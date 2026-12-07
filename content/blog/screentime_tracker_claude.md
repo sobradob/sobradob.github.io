@@ -440,17 +440,10 @@ Both data sources can return overlapping data on subsequent runs. We track the m
 
 ## Troubleshooting
 
-**"knowledgeC.db not readable"**
-Grant Full Disk Access to Terminal.app in System Settings.
-
-**"Operation not permitted" in launchd**
-Grant Full Disk Access to `/bin/bash`.
-
-**iPhone data is empty**
-Make sure your iPhone syncs with your Mac via iCloud. Check that `~/Library/Biome/` contains data. The `aw-import-screentime` tool only works with synced data, not directly from the iPhone.
-
-**Duplicate data appearing**
-Check that `screentime_data.csv.last` exists and contains a recent timestamp. If it's missing or corrupted, the script will re-extract everything.
+- **"knowledgeC.db not readable"**: Grant Full Disk Access to Terminal.app in System Settings.
+- **"Operation not permitted" in launchd**: Grant Full Disk Access to `/bin/bash`.
+- **iPhone data is empty**: Make sure your iPhone syncs with your Mac via iCloud. Check that `~/Library/Biome/` contains data. The `aw-import-screentime` tool only works with synced data, not directly from the iPhone.
+- **Duplicate data appearing**: Check that `screentime_data.csv.last` exists and contains a recent timestamp. If it's missing or corrupted, the script will re-extract everything.
 
 ## Final Thoughts
 
