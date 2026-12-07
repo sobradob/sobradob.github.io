@@ -2,6 +2,7 @@
 title: MoneroTalk Podcast - Keeping Bitcoin's Cypherpunk Dream Alive
 description: Discussion with Doug from MoneroTalk about the Forbes Monero article, crypto adoption in Cuba, privacy coins, and the future of digital cash.
 toc: true
+spacedParagraphs: true
 tags:
 - Monero
 - Privacy Coins

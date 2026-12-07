@@ -1,6 +1,7 @@
 +++
 date = "2015-12-27T22:22:16-08:00"
 draft = false
+spacedParagraphs = true
 title = "What I read in 2015"
 Tags = ["Books", "Literature"]
 Categories = ["Books", "Literature"]
@@ -12,7 +13,7 @@ It has provided me with entertainment on long journeys and education in subjects
 
 ### December (2014)
 
-#### ﻿The Prince (Niccolò Machiavelli)
+#### The Prince (Niccolò Machiavelli)
 Besides, pretexts for taking away the property are never wanting; for he who has once begun to live by robbery will always find pretexts for seizing what belongs to others; but reasons for taking life, on the contrary, are more difficult to find and sooner lapse.
 
 Two men working differently bring about the same effect, and of two working similarly, one attains his object and the other does not.
@@ -22,7 +23,7 @@ I consider that it is better to be adventurous than cautious.
 #### How to Win Friends and Influence People (Dale Carnegie)
 
 
-Most of our so- called reasoning consists in finding arguments for going on believing as we already do.
+Most of our so-called reasoning consists in finding arguments for going on believing as we already do.
 
 Martin Luther King was asked how, as a pacifist, he could be an admirer of Air Force General Daniel "Chappie" James, then the nation's highest-ranking black officer. Dr. King replied, "I judge people by their own principles - not by my own."
 
@@ -30,7 +31,7 @@ J. Pierpont Morgan observed, in one of his analytical interludes, that a person 
 
 a hundred years before Christ was born a famous old Roman poet, Publilius Syrus, remarked; "We are interested in others when they are interested in us."
 
-"Talk to people about themselves," said Disraeli, one of the shrewdest men who ever ruled the British Empire. "Talk to people about themselves and they will listen for hours ."
+"Talk to people about themselves," said Disraeli, one of the shrewdest men who ever ruled the British Empire. "Talk to people about themselves and they will listen for hours."
 
 
 #### The Autobiography of Benjamin Franklin (Benjamin Franklin)
@@ -169,7 +170,7 @@ Doubtless any horoscope seems ‘true’ if it tells you that you are highly att
 
 In Moulmein, in lower Burma, I was hated by large numbers of people — the only time in my life that I have been important enough for this to happen to me.
 
-But traditions are not killed by facts, and the tradition of Northern’ grit’ lingers.
+But traditions are not killed by facts, and the tradition of Northern ‘grit’ lingers.
 
 Gazelles are almost the only animals that look good to eat when they are still alive, in fact, one can hardly look at their hindquarters without thinking of mint sauce.
 
@@ -237,7 +238,7 @@ Once he had loved Elizabeth spiritually, sentimentally indeed, desiring her symp
 
 #### The Importance of Being Earnest: A Trivial Comedy for Serious People (Oscar Wilde)
 
-I have only been married once.  That was in consequence of a misunderstanding between myself and a young person.
+I have only been married once. That was in consequence of a misunderstanding between myself and a young person.
 
 My duty as a gentleman has never interfered with my pleasures in the smallest degree.
 
@@ -279,7 +280,7 @@ The world has far too much morality. If you added up all the homicides committed
 
 ### October, November, December
 
-#### Love in the Time of the Cholera(Gabriel Garcia Marquez)
+#### Love in the Time of the Cholera (Gabriel Garcia Marquez)
 
 All my quotes are in Spanish, but [here](https://www.goodreads.com/work/quotes/3285349-el-amor-en-los-tiempos-del-c-lera) are a few great ones.
 

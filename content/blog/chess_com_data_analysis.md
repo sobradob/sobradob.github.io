@@ -35,13 +35,11 @@ A second significant spike occurred in early 2023, reaching around 200 games per
 
 The time series of my rating reveals several interesting phases:
 
-**2020 - The Learning Phase**: Starting around 800, with high volatility as the ELO algorithm is learning my skill levels.
+- **2020 - The Learning Phase**: Starting around 800, with high volatility as the ELO algorithm is learning my skill levels.
+- **2022 - Steady Improvement**: A clear upward trend, reaching my peak around 1,500+ in early 2023.
 
-**2022 - Steady Improvement**: A clear upward trend, reaching my peak around 1,500+ in early 2023.
-
-**2023 - The Peak**: My strongest period, consistently playing in the 1,400-1,500 range with occasional spikes above 1,550. I think I took some lessons around this time and took it fairly seriously.
-
-**2024-2025 - Stabilization**: More consistent performance in the 1,400-1,500 range, with less dramatic swings (albeit I did fall for a summer).
+- **2023 - The Peak**: My strongest period, consistently playing in the 1,400-1,500 range with occasional spikes above 1,550. I think I took some lessons around this time and took it fairly seriously.
+- **2024-2025 - Stabilization**: More consistent performance in the 1,400-1,500 range, with less dramatic swings (albeit I did fall for a summer).
 
 ## Rating vs. Volume: Does Practice Make Perfect?
 

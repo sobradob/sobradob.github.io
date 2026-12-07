@@ -54,7 +54,7 @@
   {{- end }}
   {{- end }}
 
-  <div class="content">
+  <div class="content{{ if .Params.spacedParagraphs }} spaced{{ end }}">
     {{ .Content }}
   </div>
 

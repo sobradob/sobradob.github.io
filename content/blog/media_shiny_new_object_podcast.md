@@ -2,6 +2,7 @@
 title: The Shiny New Object Podcast - Predictive Modeling of Conversion Events
 description: Interview with Tom Ollerton about marketing analytics, data-driven marketing, and predictive modeling approaches for advertising algorithms.
 toc: true
+spacedParagraphs: true
 tags:
 - Marketing Analytics
 - Data Science
