@@ -38437,3 +38437,5 @@ timestamp,bot_name,request_count,host,path
 2026-12-08T03:00:00Z - 2026-12-08T04:00:00Z,Meta AI,1,boazsobrado.com,/tags/public-health/
 2026-12-08T03:00:00Z - 2026-12-08T04:00:00Z,Meta AI,1,boazsobrado.com,/tags/retail/
 2026-12-08T03:00:00Z - 2026-12-08T04:00:00Z,Meta AI,1,boazsobrado.com,/tags/revolut/
+2026-12-08T15:00:00Z - 2026-12-08T16:00:00Z,Bingbot,1,boazsobrado.com,/blog/2024/06/20/fortune-quoted-on-payments-and-crypto-2024/
+2026-12-08T15:00:00Z - 2026-12-08T16:00:00Z,ClaudeBot,2,boazsobrado.com,/sitemap.xml
