@@ -38494,3 +38494,46 @@ timestamp,bot_name,request_count,host,path
 2026-12-11T13:00:00Z - 2026-12-11T14:00:00Z,Bingbot,1,boazsobrado.com,/sitemap.xml
 2026-12-11T13:00:00Z - 2026-12-11T14:00:00Z,ClaudeBot,1,boazsobrado.com,/sitemap.xml
 2026-12-11T13:00:00Z - 2026-12-11T14:00:00Z,Meta AI,1,boazsobrado.com,/images/emdash_tufte.png
+2026-12-12T06:00:00Z - 2026-12-12T07:00:00Z,Bingbot,1,boazsobrado.com,/contact/
+2026-12-12T06:00:00Z - 2026-12-12T07:00:00Z,Bingbot,1,boazsobrado.com,/images/bitcoin_obituaries_chart.svg
+2026-12-12T06:00:00Z - 2026-12-12T07:00:00Z,Bytespider,1,boazsobrado.com,/
+2026-12-12T06:00:00Z - 2026-12-12T07:00:00Z,Bytespider,1,boazsobrado.com,/cdn-cgi/rum
+2026-12-12T06:00:00Z - 2026-12-12T07:00:00Z,Bytespider,1,boazsobrado.com,/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js
+2026-12-12T06:00:00Z - 2026-12-12T07:00:00Z,Bytespider,1,boazsobrado.com,/css/tufte.min.7dd68961528728af463e22679561ab79cc37f6b7fe5d5fec0109002d31a5c66f.css
+2026-12-12T06:00:00Z - 2026-12-12T07:00:00Z,Bytespider,3,boazsobrado.com,/images/boaz_profile_2023.jpg
+2026-12-12T06:00:00Z - 2026-12-12T07:00:00Z,Bytespider,1,boazsobrado.com,/js/site.min.d31a7241569fdd674688c2c5c2b316ad22c4f806646a054262808bdb9c1f04e1.js
+2026-12-12T06:00:00Z - 2026-12-12T07:00:00Z,ClaudeBot,1,boazsobrado.com,/blog/2018/08/11/how-to-generate-a-bitcoin-vanity-address-using-a-mac/
+2026-12-12T06:00:00Z - 2026-12-12T07:00:00Z,ClaudeBot,1,boazsobrado.com,/blog/2018/09/02/tale-of-two-johns/
+2026-12-12T06:00:00Z - 2026-12-12T07:00:00Z,ClaudeBot,1,boazsobrado.com,/blog/2020/12/11/defi-needs-a-silk-road-moment/
+2026-12-12T06:00:00Z - 2026-12-12T07:00:00Z,ClaudeBot,1,boazsobrado.com,/blog/2021/01/15/social-proof-of-work/
+2026-12-12T06:00:00Z - 2026-12-12T07:00:00Z,ClaudeBot,1,boazsobrado.com,/blog/2024/03/31/can-payments-networks-solve-the-online-ad-attribution-problem/
+2026-12-12T06:00:00Z - 2026-12-12T07:00:00Z,ClaudeBot,1,boazsobrado.com,/categories/
+2026-12-12T06:00:00Z - 2026-12-12T07:00:00Z,ClaudeBot,1,boazsobrado.com,/series/statistics/
+2026-12-12T06:00:00Z - 2026-12-12T07:00:00Z,ClaudeBot,1,boazsobrado.com,/sitemap.xml
+2026-12-12T06:00:00Z - 2026-12-12T07:00:00Z,ClaudeBot,1,boazsobrado.com,/tags/currency/
+2026-12-12T06:00:00Z - 2026-12-12T07:00:00Z,ClaudeBot,1,boazsobrado.com,/tags/economics/
+2026-12-12T06:00:00Z - 2026-12-12T07:00:00Z,ClaudeBot,1,boazsobrado.com,/tags/financial-innovation/
+2026-12-12T06:00:00Z - 2026-12-12T07:00:00Z,ClaudeBot,1,boazsobrado.com,/tags/public-health/
+2026-12-12T06:00:00Z - 2026-12-12T07:00:00Z,ClaudeBot,1,boazsobrado.com,/tags/trading-platforms/
+2026-12-12T06:00:00Z - 2026-12-12T07:00:00Z,Meta AI,1,boazsobrado.com,/blog/2018/07/21/my-time-in-utrecht/
+2026-12-12T06:00:00Z - 2026-12-12T07:00:00Z,Meta AI,1,boazsobrado.com,/blog/2018/08/11/how-to-generate-a-bitcoin-vanity-address-using-a-mac/
+2026-12-12T06:00:00Z - 2026-12-12T07:00:00Z,Meta AI,1,boazsobrado.com,/blog/2020/12/11/defi-needs-a-silk-road-moment/
+2026-12-12T06:00:00Z - 2026-12-12T07:00:00Z,Meta AI,1,boazsobrado.com,/blog/2021/09/30/hypermedia-magazine-a-cuban-crypto-community/
+2026-12-12T06:00:00Z - 2026-12-12T07:00:00Z,Meta AI,1,boazsobrado.com,/blog/2024/10/28/churchills-gift-to-poland/
+2026-12-12T06:00:00Z - 2026-12-12T07:00:00Z,Meta AI,1,boazsobrado.com,/categories/cryptocurrency/
+2026-12-12T06:00:00Z - 2026-12-12T07:00:00Z,Meta AI,1,boazsobrado.com,/series/cuban-chapter/
+2026-12-12T06:00:00Z - 2026-12-12T07:00:00Z,Meta AI,1,boazsobrado.com,/series/finance/
+2026-12-12T06:00:00Z - 2026-12-12T07:00:00Z,Meta AI,1,boazsobrado.com,/tags/aml/
+2026-12-12T06:00:00Z - 2026-12-12T07:00:00Z,Meta AI,1,boazsobrado.com,/tags/banking-regulation/
+2026-12-12T06:00:00Z - 2026-12-12T07:00:00Z,Meta AI,1,boazsobrado.com,/tags/consumer-rights/
+2026-12-12T06:00:00Z - 2026-12-12T07:00:00Z,Meta AI,1,boazsobrado.com,/tags/costa-rica/
+2026-12-12T06:00:00Z - 2026-12-12T07:00:00Z,Meta AI,1,boazsobrado.com,/tags/digital-advertising/
+2026-12-12T06:00:00Z - 2026-12-12T07:00:00Z,Meta AI,1,boazsobrado.com,/tags/epidemiology/
+2026-12-12T06:00:00Z - 2026-12-12T07:00:00Z,Meta AI,1,boazsobrado.com,/tags/film/
+2026-12-12T06:00:00Z - 2026-12-12T07:00:00Z,Meta AI,1,boazsobrado.com,/tags/growth/
+2026-12-12T06:00:00Z - 2026-12-12T07:00:00Z,Meta AI,1,boazsobrado.com,/tags/latin-america/
+2026-12-12T06:00:00Z - 2026-12-12T07:00:00Z,Meta AI,1,boazsobrado.com,/tags/lee-kuan-yew/
+2026-12-12T06:00:00Z - 2026-12-12T07:00:00Z,Meta AI,1,boazsobrado.com,/tags/market-analysis/
+2026-12-12T06:00:00Z - 2026-12-12T07:00:00Z,Meta AI,1,boazsobrado.com,/tags/retail/
+2026-12-12T06:00:00Z - 2026-12-12T07:00:00Z,PerplexityBot,1,boazsobrado.com,/blog/2024/12/22/how-digital-collateral-is-revolutionising-credit-in-emerging-markets/
+2026-12-12T06:00:00Z - 2026-12-12T07:00:00Z,PerplexityBot,1,boazsobrado.com,/robots.txt
