@@ -38625,3 +38625,7 @@ timestamp,bot_name,request_count,host,path
 2026-12-17T18:00:00Z - 2026-12-17T19:00:00Z,Bytespider,3,boazsobrado.com,/images/boaz_profile_2023.jpg
 2026-12-17T18:00:00Z - 2026-12-17T19:00:00Z,ChatGPT,1,boazsobrado.com,/
 2026-12-17T18:00:00Z - 2026-12-17T19:00:00Z,Meta AI,1,boazsobrado.com,/blog/2023/04/23/donald-trump-paul-le-roux-and-the-dutch-east-india-company-part-2/
+2026-12-17T22:00:00Z - 2026-12-17T23:00:00Z,Bingbot,1,boazsobrado.com,/sitemap_index.xml
+2026-12-17T22:00:00Z - 2026-12-17T23:00:00Z,GPTBot,2,boazsobrado.com,/
+2026-12-17T22:00:00Z - 2026-12-17T23:00:00Z,GPTBot,1,boazsobrado.com,/css/tufte.min.7dd68961528728af463e22679561ab79cc37f6b7fe5d5fec0109002d31a5c66f.css
+2026-12-17T22:00:00Z - 2026-12-17T23:00:00Z,GPTBot,1,boazsobrado.com,/images/boaz_profile_2023.jpg
