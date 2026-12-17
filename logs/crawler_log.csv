@@ -38601,3 +38601,9 @@ timestamp,bot_name,request_count,host,path
 2026-12-16T17:00:00Z - 2026-12-16T18:00:00Z,Meta AI,1,boazsobrado.com,/authors/example-author/
 2026-12-16T17:00:00Z - 2026-12-16T18:00:00Z,PerplexityBot,1,boazsobrado.com,/blog/2026/04/15/the-rise-of-the-em-dash-in-hacker-news-comments/
 2026-12-16T17:00:00Z - 2026-12-16T18:00:00Z,PerplexityBot,1,boazsobrado.com,/robots.txt
+2026-12-16T23:00:00Z - 2026-12-17T00:00:00Z,Bingbot,1,boazsobrado.com,/blog/2026/02/28/i-sued-revolut-and-won.-heres-what-happened./
+2026-12-16T23:00:00Z - 2026-12-17T00:00:00Z,Bingbot,1,boazsobrado.com,/images/revolut_lawsuit.png
+2026-12-16T23:00:00Z - 2026-12-17T00:00:00Z,Bingbot,1,boazsobrado.com,/robots.txt
+2026-12-16T23:00:00Z - 2026-12-17T00:00:00Z,ClaudeBot,5,boazsobrado.com,/
+2026-12-16T23:00:00Z - 2026-12-17T00:00:00Z,ClaudeBot,4,boazsobrado.com,/robots.txt
+2026-12-16T23:00:00Z - 2026-12-17T00:00:00Z,ClaudeBot,1,boazsobrado.com,/sitemap.xml
