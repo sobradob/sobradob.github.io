@@ -22,7 +22,7 @@ Columbus landed in the New World in 1492. By the 1520s—barely thirty years lat
 
 Bartolomé de las Casas's writings are some of our primary windows into this period. Las Casas was a Dominican friar who spent decades in the Americas and became one of history's earliest human rights advocates. *A Short Account of the Destruction of the Indies* (1552), written as a plea to the Spanish Crown, catalogues atrocity after atrocity committed by the conquistadors against indigenous peoples.
 
-Las Casas is the closest we get to a pro-indigenous perspective. Here lies the problem with studying this period: we have almost no unfiltered indigenous perspective. The vanquished left few written records. Las Casas was the closest we get. We have Cortés writing his promotional letters to the King. We have Las Casas writing his histories. But the voices of those who experienced the conquest from the other side are largely silent.
+Las Casas is the closest we get to a pro-indigenous perspective. Here lies the problem with studying this period: we have almost no unfiltered indigenous perspective. The vanquished left few written records. We have Cortés writing his promotional letters to the King. We have Las Casas writing his histories. But the voices of those who experienced the conquest from the other side are largely silent.
 
 Las Casas is unquestionably a moral figure. His willingness to criticise the brutality of his own countrymen, at considerable personal risk, was remarkable for his time. But he was also a man with a political agenda. He wrote *A Short Account* specifically to persuade the king to implement reforms protecting indigenous peoples. This purpose shapes everything he writes.
 

@@ -7,20 +7,20 @@ Tags = ["Books", "Literature"]
 Categories = ["Books", "Literature"]
 +++
 
-I bought my Kindle slightly over a year ago, and since it has accompanied me everywhere I've been.
+I bought my Kindle slightly over a year ago, and since then it has accompanied me everywhere I've been.
 It has provided me with entertainment on long journeys and education in subjects where I had none. I would like to share some of my favourite quotes. I have sorted them based on when I started reading them, with some slight editing.
 
 
-### December (2014)
+## December (2014)
 
-#### The Prince (Niccolò Machiavelli)
+### The Prince (Niccolò Machiavelli)
 Besides, pretexts for taking away the property are never wanting; for he who has once begun to live by robbery will always find pretexts for seizing what belongs to others; but reasons for taking life, on the contrary, are more difficult to find and sooner lapse.
 
 Two men working differently bring about the same effect, and of two working similarly, one attains his object and the other does not.
 
 I consider that it is better to be adventurous than cautious.
 
-#### How to Win Friends and Influence People (Dale Carnegie)
+### How to Win Friends and Influence People (Dale Carnegie)
 
 
 Most of our so-called reasoning consists in finding arguments for going on believing as we already do.
@@ -29,12 +29,12 @@ Martin Luther King was asked how, as a pacifist, he could be an admirer of Air F
 
 J. Pierpont Morgan observed, in one of his analytical interludes, that a person usually has two reasons for doing a thing: one that sounds good and a real one.
 
-a hundred years before Christ was born a famous old Roman poet, Publilius Syrus, remarked; "We are interested in others when they are interested in us."
+A hundred years before Christ was born a famous old Roman poet, Publilius Syrus, remarked: "We are interested in others when they are interested in us."
 
 "Talk to people about themselves," said Disraeli, one of the shrewdest men who ever ruled the British Empire. "Talk to people about themselves and they will listen for hours."
 
 
-#### The Autobiography of Benjamin Franklin (Benjamin Franklin)
+### The Autobiography of Benjamin Franklin (Benjamin Franklin)
 
 Most people dislike vanity in others, whatever share they have of it themselves.
 
@@ -48,7 +48,7 @@ A man being sometimes more generous when he has but a little money than when he 
 
 In order to secure my credit and character as a tradesman, I took care not only to be in reality industrious and frugal, but to avoid all appearances to the contrary.
 
-#### Theodore Roosevelt; an Autobiography (Roosevelt, Theodore)
+### Theodore Roosevelt: An Autobiography (Theodore Roosevelt)
 
 I thoroughly enjoyed Harvard, and I am sure it did me good, but only in the general effect, for there was very little in my actual studies which helped me in after life.
 
@@ -60,7 +60,7 @@ I went around there often enough to have the men get accustomed to me and to hav
 
 It is not often that a man can make opportunities for himself. But he can put himself in such shape that when or if the opportunities come he is ready to take advantage of them.
 
-No one of us cares permanently to have some one else conscientiously striving to do him good; what we want is to work with that some one else for the good of both of us
+No one of us cares permanently to have some one else conscientiously striving to do him good; what we want is to work with that some one else for the good of both of us.
 
 Any man who has met with success, if he will be frank with himself, must admit that there has been a big element of fortune in the success.
 
@@ -68,11 +68,11 @@ Let him remember, by the way, that the unforgivable crime is soft hitting. Do no
 
 We made no promise which we could not and did not keep. We made no threat which we did not carry out.
 
-Nine-tenths of wisdom is to be wise in time, and at the right time;
+Nine-tenths of wisdom is to be wise in time, and at the right time.
 
-### January
+## January
 
-#### Sam Walton Made in America (Sam Walton)
+### Sam Walton: Made in America (Sam Walton)
 
 I learned a long time ago that exercising your ego in public is definitely not the way to build an effective organization.
 
@@ -82,7 +82,7 @@ Now I realize the simple truth: I got into retailing because I was tired and I w
 
 Another way we tried hard to make up for our lack of experience and sophistication was to spend as much time as we could checking out the competition.
 
-#### Andrew Carnegie (David Nasaw)
+### Andrew Carnegie (David Nasaw)
 
 With a talent for cloaking self-interest in larger humanitarian concerns, he made a premature case for free public libraries.
 
@@ -90,9 +90,9 @@ Carnegie had all his life found a way to attach himself to older people who coul
 
 To raise money for roads not yet built and probably not really needed, Carnegie and Scott trafficked in what Richard White refers to as “the utilitarian fictions of capitalism.”
 
-WHEN A.B. FARQUHAR, a Pennsylvania businessman, mentioned to Carnegie that he was always sure to be in his office by “seven in the morning,” Carnegie remarked laughingly: “‘You must be a lazy man if it takes you ten hours to do a day’s work.’
+WHEN A.B. FARQUHAR, a Pennsylvania businessman, mentioned to Carnegie that he was always sure to be in his office by “seven in the morning,” Carnegie remarked laughingly: “You must be a lazy man if it takes you ten hours to do a day’s work.”
 
-#### The Picture of Dorian Gray (Oscar Wilde)
+### The Picture of Dorian Gray (Oscar Wilde)
 
 The highest as the lowest form of criticism is a mode of autobiography.
 
@@ -108,15 +108,15 @@ It is silly of you, for there is only one thing in the world worse than being ta
 
 When one is in love, one always begins by deceiving one's self, and one always ends by deceiving others.
 
-Whenever a man does a thoroughly stupid thing, it is always from the noblest motives."
+Whenever a man does a thoroughly stupid thing, it is always from the noblest motives.
 
-one of those middle-aged mediocrities so common in London clubs who have no enemies, but are thoroughly disliked by their friends;
+one of those middle-aged mediocrities so common in London clubs who have no enemies, but are thoroughly disliked by their friends.
 
 "What nonsense people talk about happy marriages!" exclaimed Lord Henry. "A man can be happy with any woman, as long as he does not love her."
 
-### February
+## February
 
-#### War and Peace (graf Leo Tolstoy)
+### War and Peace (Leo Tolstoy)
 
 He spoke with such self-confidence that his hearers could not be sure whether what he said was very witty or very stupid.
 
@@ -140,29 +140,29 @@ Not only does a good army commander not need any special qualities, on the contr
 
 The profoundest and most excellent dispositions and orders seem very bad, and every learned militarist criticizes them with looks of importance, when they relate to a battle that has been lost, and the very worst dispositions and orders seem very good, and serious people fill whole volumes to demonstrate their merits, when they relate to a battle that has been won.
 
-And as it always happens in contests of cunning that a stupid person gets the better of cleverer ones,
+And as it always happens in contests of cunning that a stupid person gets the better of cleverer ones.
 
-#### Losing My Virginity: How I Survived, Had Fun, and Made a Fortune Doing Business My Way (Richard Branson)
+### Losing My Virginity: How I Survived, Had Fun, and Made a Fortune Doing Business My Way (Richard Branson)
 
 Granny was 99 when she died. Shortly before that, she had written to me to say that the previous ten years had been the best of her life.
 
 As he walked out of the meeting, he turned to one of his companions and made a comment which was picked up on the intercom and broadcast all over the office. He said, ‘I’ll be in my grave before that fucker gets his logo on my trains.’
 
-#### The History of the Peloponnesian War (Thucydides)
+### The History of the Peloponnesian War (Thucydides)
 
 Men's indignation, it seems, is more excited by legal wrong than by violent wrong; the first looks like being cheated by an equal, the second like being compelled by a superior.
 
 I am more afraid of our own blunders than of the enemy's devices.
 
-Zeal is always at its height at the commencement of an undertaking
+Zeal is always at its height at the commencement of an undertaking.
 
-The truth is that great good fortune coming suddenly and unexpectedly tends to make a people insolent;
+The truth is that great good fortune coming suddenly and unexpectedly tends to make a people insolent.
 
 In this contest the blunter wits were most successful.
 
-### May
+## May
 
-#### Collected Essays (Orwell, George, 1903-1950)
+### Collected Essays (George Orwell)
 
 It is curious, but till that moment I had never realized what it means to destroy a healthy, conscious man. When I saw the prisoner step aside to avoid the puddle, I saw the mystery, the unspeakable wrongness, of cutting a life short when it is in full tide.
 
@@ -180,7 +180,7 @@ All writers are vain, selfish, and lazy, and at the very bottom of their motives
 
 There are people who are convinced of the wickedness both of armies and of police forces, but who are nevertheless much more intolerant and inquisitorial in outlook than the normal person who believes that it is necessary to use violence in certain circumstances. They will not say to somebody else, “Do this, that and the other or you will go to prison”, but they will, if they can, get inside his brain and dictate his thoughts for him in the minutest particulars.
 
-#### Journey to the West (Wu Cheng-en)
+### Journey to the West (Wu Cheng-en)
 
 ‘The magistrate may be wrong and the sergeant may be wrong, but the man who comes to get you is never wrong.’
 
@@ -204,21 +204,21 @@ How true it is that the night is long in loneliness and short in pleasure.
 
 ‘Make a move and your fortune’s one third made.’
 
-“There’s an old saying that there’s nothing like liquor for ending a life,” Monkey replied, “and another that there’s nothing like liquor for solving any problem. Liquor’s very useful stuff.
+“There’s an old saying that there’s nothing like liquor for ending a life,” Monkey replied, “and another that there’s nothing like liquor for solving any problem. Liquor’s very useful stuff.”
 
 “You’ve no more chance of getting away from here than of covering up a fart with your hands. Where do you think you’re going?”
 
 ‘Trust not the straightest of the straight; beware of the inhuman human.’
 
-“Soft words will get you anywhere on earth; act rough and you won’t move a single step,”
+“Soft words will get you anywhere on earth; act rough and you won’t move a single step.”
 
 “This is in all of our interests. We may not be much use, but even a fart can strengthen a breeze.”
 
-‘The mountain may be in view, but your horse will collapse before you get there.
+‘The mountain may be in view, but your horse will collapse before you get there.’
 
-### June
+## June
 
-#### Burmese Days (Orwell, George, 1903-1950)
+### Burmese Days (George Orwell)
 
 If only he would always talk about shooting, instead of about books and Art and that mucky poetry!
 
@@ -230,21 +230,21 @@ An earthquake is such fun when it is over. It is so exhilarating to reflect that
 
 Once he had loved Elizabeth spiritually, sentimentally indeed, desiring her sympathy more than her caresses; now, when he had lost her, he was tormented by the basest physical longing.
 
-### July
+## July
 
-#### The Gambler (Fyodor Dostoyevsky)
+### The Gambler (Fyodor Dostoyevsky)
 
 "Invite a man to your table, and soon he will place his feet upon it."
 
-#### The Importance of Being Earnest: A Trivial Comedy for Serious People (Oscar Wilde)
+### The Importance of Being Earnest: A Trivial Comedy for Serious People (Oscar Wilde)
 
 I have only been married once. That was in consequence of a misunderstanding between myself and a young person.
 
 My duty as a gentleman has never interfered with my pleasures in the smallest degree.
 
-### August
+## August
 
-#### The Brothers Karamazov (Fyodor Dostoyevsky)
+### The Brothers Karamazov (Fyodor Dostoyevsky)
 
 As a general rule, people, even the wicked, are much more naïve and simple-hearted than we suppose. And we ourselves are, too.
 
@@ -252,13 +252,13 @@ He had a high opinion of his own insight, a weakness excusable in him as he was 
 
 The man who lies to himself and listens to his own lie comes to such a pass that he cannot distinguish the truth within him, or around him, and so loses all respect for himself and for others.
 
-Schoolboys are a merciless race, individually they are angels, but together, especially in schools, they are often merciless. Their teasing has stirred up a gallant spirit
+Schoolboys are a merciless race, individually they are angels, but together, especially in schools, they are often merciless. Their teasing has stirred up a gallant spirit.
 
-Don't despise me for [pg 225] that, sir, in Russia men who drink are the best. The best men amongst us are the greatest drunkards.
+Don't despise me for that, sir, in Russia men who drink are the best. The best men amongst us are the greatest drunkards.
 
-### September
+## September
 
-#### The Better Angels of Our Nature: Why Violence Has Declined (Steven Pinker)
+### The Better Angels of Our Nature: Why Violence Has Declined (Steven Pinker)
 
 As the novelist Robert Howard put it, “Civilized men are more discourteous than savages because they know they can be impolite without having their skulls split.”
 
@@ -268,19 +268,19 @@ In Mario Puzo’s novel The Godfather, Vito Corleone is credited with the princi
 
 The American implementation had a flaw that is best captured in the actor Ice-T’s impression of Thomas Jefferson reviewing a draft of the Constitution: “Let’s see: freedom of speech; freedom of religion; freedom of the press; you can own niggers . . . Looks good to me!”
 
-Genghis Khan, offered this reflection on the pleasures of life: “The greatest joy a man can know is to conquer his enemies and drive them before him. To ride their horses and take away their possessions. To see the faces of those who were dear to them bedewed with tears, and to clasp their wives and daughters in his arms.”
+Genghis Khan offered this reflection on the pleasures of life: “The greatest joy a man can know is to conquer his enemies and drive them before him. To ride their horses and take away their possessions. To see the faces of those who were dear to them bedewed with tears, and to clasp their wives and daughters in his arms.”
 
 David Hume observed, “The humour of blaming the present, and admiring the past, is strongly rooted in human nature, and has an influence even on persons endowed with the profoundest judgment and most extensive learning.”
 
-Mothers with postpartum depression often feel emotionally detached from their newborns and may harbor intrusive thoughts of harming them. Mild depression, psychologists have found, often gives people a more accurate appraisal of their life prospects than the rose-tinted view we normally enjoy. The typical rumination of a depressed new mother—how will I cope with this burden?—
+Mothers with postpartum depression often feel emotionally detached from their newborns and may harbor intrusive thoughts of harming them. Mild depression, psychologists have found, often gives people a more accurate appraisal of their life prospects than the rose-tinted view we normally enjoy. The typical rumination of a depressed new mother—how will I cope with this burden?
 
-George Orwell with an earlier formulation of the idea: “The secret of rulership is to combine a belief in one’s own infallibility with a power to learn from past mistakes.”
+George Orwell offered an earlier formulation of the idea: “The secret of rulership is to combine a belief in one’s own infallibility with a power to learn from past mistakes.”
 
 The world has far too much morality. If you added up all the homicides committed in pursuit of self-help justice, the casualties of religious and revolutionary wars, the people executed for victimless crimes and misdemeanors, and the targets of ideological genocides, they would surely outnumber the fatalities from amoral predation and conquest.
 
-### October, November, December
+## October, November, December
 
-#### Love in the Time of the Cholera (Gabriel Garcia Marquez)
+### Love in the Time of Cholera (Gabriel García Márquez)
 
 All my quotes are in Spanish, but [here](https://www.goodreads.com/work/quotes/3285349-el-amor-en-los-tiempos-del-c-lera) are a few great ones.
 

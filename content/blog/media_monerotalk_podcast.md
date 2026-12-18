@@ -49,13 +49,13 @@ An in-depth conversation with Doug from MoneroTalk about my Forbes article "Mone
 
 I more or less forgot about it for a good few years until early 2017-2016 when it started hitting the headlines again. I was in an interesting situation because I was trying to set up a business in Cuba. Back then, Obama had gone to Cuba, there was all this talk about Cuba reopening to the world, and American companies like Stripe and Airbnb all went to Cuba. I was in my early 20s and said if they're going to find business opportunities there, I'm going to try to do the same.
 
-I went to Cuba and tried to set up this online e-commerce business - very simple, sell stuff online to people that were going to visit there. I very quickly discovered that it's not that easy to send money to a place like Cuba. Every single financial transaction in terms of sending money, receiving money, doing any sort of business online, even though it was totally legal and in accordance to US policy at the time, was very hard because of compliance costs. Banks' compliance departments said yes to Stripe, yes to Airbnb, but I heard no all the time.
+I went to Cuba and tried to set up this online e-commerce business - very simple, sell stuff online to people that were going to visit there. I very quickly discovered that it's not that easy to send money to a place like Cuba. Every single financial transaction in terms of sending money, receiving money, doing any sort of business online, even though it was totally legal and in accordance with US policy at the time, was very hard because of compliance costs. Banks' compliance departments said yes to Stripe, yes to Airbnb, but I heard no all the time.
 
 Then I discovered that crypto, which had served me very well in my university days on Silk Road, was also useful for the day-to-day operation of my business. I was basically buying and selling crypto to pay my suppliers there - taxi drivers, people that had hotel rooms. I was doing business with Airbnb, with Booking.com, these very established American companies and getting paid in Europe, and then I would pay suppliers in Cuba using cash, with crypto as the bridge, mostly Bitcoin at the time.
 
 **Host:** You were buying Bitcoin in Europe, selling it for cash in Cuba and giving it to suppliers in cash?
 
-**Boaz:** Exactly. There was nothing there - no established infrastructure. You meet people in WhatsApp groups and chat with people. Local Bitcoin wasn't even available. I was one of the first ones there - pretty sure for a while I was one of the biggest people selling Bitcoin in Cuba.
+**Boaz:** Exactly. There was nothing there - no established infrastructure. You meet people in WhatsApp groups and chat with people. LocalBitcoins wasn't even available. I was one of the first ones there - pretty sure for a while I was one of the biggest people selling Bitcoin in Cuba.
 
 The story got really crazy when John McAfee showed up because then he had a lot of crypto to sell and I helped him a few times because he had to pay for his massive yacht in the Hemingway Marina.
 
@@ -85,7 +85,7 @@ I don't log on to dark net markets as often as I once did, but every time I do, 
 
 **Boaz:** To be honest with you, one of the biggest things that surprised me is that Monero is not dead. Monero had this huge wave of delistings last year where it basically got delisted from everywhere, and it didn't die. It was resilient - it would always come back to its \$150 number. No matter how hard it got delisted, that basically tells you something. When you make it really hard for people to buy a crypto asset and nevertheless the price goes up, that tells you there's a lot of underlying latent demand for it.
 
-My intuition is that this demand is more utility-driven than speculative-driven because it is very widely used across a vast variety of platforms for digital cash purposes. The resilience of Monero did stand out to me, and the fact that a pretty comprehensive attempt at state censorship didn't really seem to impact it much. I think regulators have probably taken notice and thought to themselves, if we couldn't make one of the smaller ones go away and die, we're going to look like complete idiots if we try to do the same to one of the bigger ones.
+My intuition is that this demand is more utility-driven than speculation-driven because it is very widely used across a vast variety of platforms for digital cash purposes. The resilience of Monero did stand out to me, and the fact that a pretty comprehensive attempt at state censorship didn't really seem to impact it much. I think regulators have probably taken notice and thought to themselves, if we couldn't make one of the smaller ones go away and die, we're going to look like complete idiots if we try to do the same to one of the bigger ones.
 
 ## The Four Pillars of Crypto
 
@@ -123,7 +123,7 @@ The very real demand exists precisely because it is useful to circumvent all sor
 
 ## Media Coverage and Adoption
 
-**Host:** Do you see that message going out further? We saw a bunch of articles that came out in Mexico after we did Monetopia, and we ended up doing a good job with media coverage. Do you see this growing - it being adopted for these purposes and talked about on a larger level?
+**Host:** Do you see that message going out further? We saw a bunch of articles that came out in Mexico after we did Monerotopia, and we ended up doing a good job with media coverage. Do you see this growing - it being adopted for these purposes and talked about on a larger level?
 
 **Boaz:** There's always this feeling that somehow they were dampening this meme from spreading - nobody wants to say the M word. I think there is definitely a reason why it's hard to talk about Monero.
 
@@ -157,7 +157,7 @@ There's this \$10,000 reporting limit which was basically instituted in 1970. \$
 
 **Host:** That would be the most based thing that Trump could possibly do - move forward with somehow eliminating the Bank Secrecy Act. It's very much a violation of the Fourth Amendment, and how they've gotten away with it this long, I don't know.
 
-**Boaz:** It's also increasingly not in the US government's state interests. You've got a growing amount of US dollar debt, and someone needs to hold this US dollar debt. China is not buying it anymore. Maybe stablecoins are a very powerful answer to it - maybe you can replace the entire multi-trillion dollar eurodollar market with stablecoins. That way you get a bunch of foreigners holding US debt for free, you get to inflate your debt away on the entire world, you retain dollar hegemony, and the only thing stopping you is some antiquated regulation from the 1970s whereby you have to KYC someone in Nigeria using a stablecoin to spend \$5 on a meal. It's not worth it for the government either.
+**Boaz:** It's also increasingly not in the US government's interests. You've got a growing amount of US dollar debt, and someone needs to hold this US dollar debt. China is not buying it anymore. Maybe stablecoins are a very powerful answer to it - maybe you can replace the entire multi-trillion dollar eurodollar market with stablecoins. That way you get a bunch of foreigners holding US debt for free, you get to inflate your debt away on the entire world, you retain dollar hegemony, and the only thing stopping you is some antiquated regulation from the 1970s whereby you have to KYC someone in Nigeria using a stablecoin to spend \$5 on a meal. It's not worth it for the government either.
 
 ## Monero's Technical Future
 
@@ -173,9 +173,9 @@ I think Peter Schiff got radicalized a little bit by the fact that his bank in P
 
 **Host:** Let me ask about current platforms. What are people using these days to swap in and out from Monero to cash or other cryptocurrencies?
 
-**Boaz:** Right now, Haveno is the big one that's new. Local Monero was very popular and they shut down - nobody really knows why. From a regulatory perspective, it's very hard to run these businesses.
+**Boaz:** Right now, Haveno is the big one that's new. LocalMonero was very popular and they shut down - nobody really knows why. From a regulatory perspective, it's very hard to run these businesses.
 
-**Host:** I'm currently the guy behind XMR Bazaar. What we've done is we don't take any fees, we don't profit off any of the transactions that are taking place on the platform. I think that's a very good, safe way to run these things. People can post like "looking to sell Monero for cash" as long as it's legal in their jurisdiction. Even Local Monero - there was nothing illegal about it. Where they really ran into problems was people using it for purposes of running a business.
+**Host:** I'm currently the guy behind XMR Bazaar. What we've done is we don't take any fees, we don't profit off any of the transactions that are taking place on the platform. I think that's a very good, safe way to run these things. People can post like "looking to sell Monero for cash" as long as it's legal in their jurisdiction. Even LocalMonero - there was nothing illegal about it. Where they really ran into problems was people using it for purposes of running a business.
 
 **Boaz:** I've lost so many bank accounts doing peer-to-peer trading because the banks absolutely hate it when you do it, even when I didn't do it as a business - I was just trying to test out different platforms.
 
@@ -233,7 +233,7 @@ But it's always been in the back of my mind because ultimately it's a very fast-
 
 **Host:** Any other info you want to get out there - things you're working on, projects, places to find you?
 
-**Boaz:** You can find me on Twitter - @bsobrado. Thank you very much for having me. I'm looking forward to finding out more about how things keep going. I think the Monero community has some good days ahead of itself, and I'm very curious to find out more about these peer-to-peer Serai DEX exchanges because I think this is one of the biggest use cases and biggest sources of demand that Monero has. If it can satisfy that need, then the crypto world will be so much richer.
+**Boaz:** You can find me on Twitter - @bsobrado. Thank you very much for having me. I'm looking forward to finding out more about how things keep going. I think the Monero community has some good days ahead of it, and I'm very curious to find out more about these peer-to-peer Serai DEX exchanges because I think this is one of the biggest use cases and biggest sources of demand that Monero has. If it can satisfy that need, then the crypto world will be so much richer.
 
 **Host:** Thank you so much for writing the article. I thought you did a great job. It's nice to see people starting to get the word out on Monero beyond just our inner circle here. Really appreciate talking to you, man.
 

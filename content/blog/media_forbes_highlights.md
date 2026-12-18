@@ -21,7 +21,7 @@ I have written about 280 pieces for Forbes since September 2024, mostly on predi
 - [Alleged Insider Nets $1 Million On Polymarket In 24 Hours](https://www.forbes.com/sites/boazsobrado/2025/12/04/alleged-insider-nets-1-million-on-polymarket-in-24-hours/) (December 2025)
 - [Prediction Markets Are The Super Bowl's Breakout Winners](https://www.forbes.com/sites/boazsobrado/2026/02/07/prediction-markets-are-the-super-bowls-breakout-winners/) (February 2026), cited in a House Agriculture Committee hearing record
 - [Fresh Wallets Made $12M On Polymarket Hours Before Iran Airstrikes](https://www.forbes.com/sites/boazsobrado/2026/03/02/fresh-wallets-made-12m-on-polymarket-hours-before-iran-airstrikes/) (March 2026)
-- ['Every Bet Wins' – Prediction Market Insiders Trace Back To India](https://www.forbes.com/sites/boazsobrado/2026/04/02/every-bet-wins--prediction-market-insiders-trace-back-to-india/) (April 2026), cited in a comment to the CFTC by the Wharton Forensic Analytics Lab
+- ['Every Bet Wins'—Prediction Market Insiders Trace Back To India](https://www.forbes.com/sites/boazsobrado/2026/04/02/every-bet-wins--prediction-market-insiders-trace-back-to-india/) (April 2026), cited in a comment to the CFTC by the Wharton Forensic Analytics Lab
 
 ## Crypto
 

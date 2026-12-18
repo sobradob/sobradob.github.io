@@ -12,7 +12,7 @@ date: '2026-01-14T12:00:00+00:00'
 draft: false
 ---
 
-Last year [I wrote about](https://boazsobrado.com/blog/2024/04/01/decentralised-bitcoin-trading-platform-bisq-has-hit-record-highs/) BISQ hitting record highs. Those records have since been smashed. Q2 2024 saw over 60 million dollars in volume, and 2025 sustained those levels throughout the year.
+Last year [I wrote about](https://boazsobrado.com/blog/2024/04/01/decentralised-bitcoin-trading-platform-bisq-has-hit-record-highs./) BISQ hitting record highs. Those records have since been smashed. Q2 2024 saw over 60 million dollars in volume, and 2025 sustained those levels throughout the year.
 
 ![](/images/bisq_all_trades_2026.png)
 

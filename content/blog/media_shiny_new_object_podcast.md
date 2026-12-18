@@ -49,7 +49,7 @@ Understanding what conversions truly represent value driven by advertising rathe
 
 ## Introduction
 
-**Tom:** Hello and welcome to the shiny new object podcast. My name is Tom Ollerton, I'm the founder of Automated Creative, and this is a podcast about the future of data-driven marketing. I have the privileged position of being able to interview some amazing people from across the industry about their vision for the future of this industry, and this week is absolutely no different. I'm on a call with Boaz Sobrado, who is director of marketing analytics at Capital.com.
+**Tom:** Hello and welcome to The Shiny New Object Podcast. My name is Tom Ollerton, I'm the founder of Automated Creative, and this is a podcast about the future of data-driven marketing. I have the privileged position of being able to interview some amazing people from across the industry about their vision for the future of this industry, and this week is absolutely no different. I'm on a call with Boaz Sobrado, who is director of marketing analytics at Capital.com.
 
 So Boaz, for anyone who doesn't know who you are and what you do, could you give them a quick background?
 
@@ -73,7 +73,7 @@ So one thing that I've particularly liked about books is looking at books that h
 
 **Boaz:** So this is something that I've heard recommended by other people in other fields as well. I mean it's no coincidence that people to this day like reading the classics, so to speak, both in literature but in other fields. But the way I personally came across it is I was wandering around in the library and I came across a very old direct response handbook from over 100 years ago. And as I started reading through it, I realized "oh actually, a lot of the stuff that is mentioned here, if it's not very clearly obviously out of date, then it's actually very useful." So that's how I stumbled into this little niche.
 
-**Tom:** It's interesting, and I'm writing a book myself at the minute about the relationship between data, creativity and marketing, and it's really frustrating because everyone wants to talk about generative AI, which I do as well, but by the time it gets published next year, that'll be a whole different beast - may have faded or morphed, who knows. So yes, you have to think like "okay, how can I put stuff in this book that hopefully would be useful in 100 years time?"
+**Tom:** It's interesting, and I'm writing a book myself at the minute about the relationship between data, creativity and marketing, and it's really frustrating because everyone wants to talk about generative AI, which I do as well, but by the time it gets published next year, that'll be a whole different beast - may have faded or morphed, who knows. So yes, you have to think like "okay, how can I put stuff in this book that hopefully would be useful in 100 years' time?"
 
 ## Book Recommendation
 
@@ -105,7 +105,7 @@ The point being that if you develop a good instinctive familiarity with the data
 
 You know, are Mondays usually stronger than Tuesdays? Or is Friday the strongest day? Is the last Friday of the month unusually strong, or is it the first Monday of the month that's unusually strong? Just sort of getting an intuition around the data heartbeat of the business.
 
-And once you've done that, once you've acquired that instinctive feeling for it, you can immediately spot trends. So in particular, there's an anecdote where I saw that our conversion rates in a previous business were dropping significantly. And I managed to, after digging around a little bit, figure out that there was a relatively niche issue in one of the implementations of the onboarding flow that impacted a subset of users that would have otherwise taken a significant amount for someone to spot because it was such a niche issue.
+And once you've done that, once you've acquired that instinctive feeling for it, you can immediately spot trends. So in particular, there's an anecdote where I saw that our conversion rates in a previous business were dropping significantly. And I managed to, after digging around a little bit, figure out that there was a relatively niche issue in one of the implementations of the onboarding flow that impacted a subset of users that would have otherwise taken a significant amount of time for someone to spot because it was such a niche issue.
 
 But nevertheless, because I had this intuitive feel for what was going on, I managed to figure out that something was wrong and relatively quickly identify it. Even though as a marketer I wasn't strictly responsible for the onboarding process, nevertheless it impacted the performance significantly, so I could drag it out and try to figure it out with the responsible product manager.
 
@@ -149,7 +149,7 @@ Now what that effectively means is that if Google's doing it on their end, then 
 
 **Tom:** And so how common is predictive modeling of conversion events and how much of a shiny new object is it in your experience?
 
-**Boaz:** I think it's pretty shiny object in the sense of a lot of people want to do it, a lot of people try to do it. I think it is potentially something that can be quite tricky to do, simply because depending on the infrastructure and the size of the team that you might have, you know, you might not actually have a dedicated data scientist out there being able to actually put together machine learning models to try to predict the value of every single account or user that you acquire.
+**Boaz:** I think it's a pretty shiny object in the sense of a lot of people want to do it, a lot of people try to do it. I think it is potentially something that can be quite tricky to do, simply because depending on the infrastructure and the size of the team that you might have, you know, you might not actually have a dedicated data scientist out there being able to actually put together machine learning models to try to predict the value of every single account or user that you acquire.
 
 That being said, what I think is quite common is a much simpler version of this, which is some sort of simple lead scoring algorithm. I think most companies that do user acquisition have some sort of lead scoring whereby they draw these lines of "if the user meets this requirement then it's worth X, and if the user meets that requirement then it's worth Y." From that perspective, it's I think relatively common.
 
@@ -165,11 +165,11 @@ And then what you see is: first teenager at the end of the day gets three custom
 
 So that's sort of a long-winded anecdote towards incrementality, but the point I wanted to make is you have to be aware of the dynamics of incrementality when it comes to the actual conversion events that you're feeding back to the platform, such that whether you've got a data scientist or not, you need to be aware of what is actually driving value for you and your business.
 
-Now if you do not have a data scientist, I think keeping taking this to heart and being very very conscious of the fact that not all of the conversions that the ad platform takes credit for are actually real and they can legitimately take credit for them - I think that's the single most important thing you can do. And if you keep that in mind and you interrogate the data based on that notion, you'll do very well.
+Now if you do not have a data scientist, I think taking this to heart and being very very conscious of the fact that not all of the conversions that the ad platform takes credit for are actually real and they can legitimately take credit for them - I think that's the single most important thing you can do. And if you keep that in mind and you interrogate the data based on that notion, you'll do very well.
 
 With regards to when you actually do have a data scientist and you can actually work towards building these predictive lifetime value models, I think there's two things you can focus on.
 
-First of all, generally when it comes to user acquisitions, what people use as a signal to estimate the lifetime value of the user is the first or the first couple of transactions that a user makes will very much inform the value of the user going forward. Now that's kind of the baseline that the data scientist needs to work on top of and need to try to improve that model iteratively, right? Go through it: "okay, I know that if you make two transactions in the first day then you're most likely to be worth X. Okay, well how can I improve this model? Does the amount of times you log in before transaction inform it?" etc., etc. And then that's the actual value, if you're technically capable enough and have the right infrastructure, that you can feed back to the advertising platform. That's one thing that I would focus on in that respect.
+First of all, generally when it comes to user acquisitions, what people use as a signal to estimate the lifetime value of the user is the first or the first couple of transactions that a user makes will very much inform the value of the user going forward. Now that's kind of the baseline that the data scientist needs to work on top of and needs to try to improve that model iteratively, right? Go through it: "okay, I know that if you make two transactions in the first day then you're most likely to be worth X. Okay, well how can I improve this model? Does the amount of times you log in before transaction inform it?" etc., etc. And then that's the actual value, if you're technically capable enough and have the right infrastructure, that you can feed back to the advertising platform. That's one thing that I would focus on in that respect.
 
 The second is actually just testing - trying to test as much as possible what is it that the algorithm will work well with if you feed them these values versus what are the things that will simply not be functional.
 

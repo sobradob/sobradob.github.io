@@ -3,16 +3,16 @@ title = "Raising money for friends hurt by Hurricane Irma"
 date = "2017-10-25T18:51:23+08:00"
 categories = ["Latin America","Cuba","Airbnb","Fundraising"]
 keywords = ["Latin America","Cuba","Airbnb","Fundraising"]
-description = "For the last year I have been helping people in Cuba sell tourism services online. In practice, this usually means creating accomodation listings on sites like Airbnb..."
-draft = "false"
+description = "For the last year I have been helping people in Cuba sell tourism services online. In practice, this usually means creating accommodation listings on sites like Airbnb..."
+draft = false
 series = "Cuban Chapter"
 
 +++
-For the last year I have been helping people in Cuba sell tourism services online. In practice, this usually means creating accomodation listings on sites like Airbnb, messaging the guests and making sure the money gets to the hosts. About six months into doing this, I discovered a tool called [Guesty](https://www.guesty.com/) which made things considerably easier (more on this in a bit).
+For the last year I have been helping people in Cuba sell tourism services online. In practice, this usually means creating accommodation listings on sites like Airbnb, messaging the guests and making sure the money gets to the hosts. About six months into doing this, I discovered a tool called [Guesty](https://www.guesty.com/) which made things considerably easier (more on this in a bit).
 
-In September due to Hurricane Irma came. Most guests cancelled their reservations. This in itself, put many of the people we work with in a financially difficult position. Fortunately the hurricane did not hit Havana directly, although there was some flooding. Most of our clients were unaffected. Except for the Baylac family.
+In September, Hurricane Irma came. Most guests cancelled their reservations. This in itself, put many of the people we work with in a financially difficult position. Fortunately the hurricane did not hit Havana directly, although there was some flooding. Most of our clients were unaffected. Except for the Baylac family.
 
-The Baylac family are one of our best partners. Jenny and Jorge are so loving to their guests, so attentive to their every need, that not a single person hsd given them anything less than 5 stars. Just to give you an ideal of how amazing they are, I'll quote one of the reviews
+The Baylac family are one of our best partners. Jenny and Jorge are so loving to their guests, so attentive to their every need, that not a single person had given them anything less than 5 stars. Just to give you an idea of how amazing they are, I'll quote one of the reviews:
 
 
 ![baylac reviews](/images/baylac1.png)
@@ -26,18 +26,18 @@ One of the many reasons their place is so popular is because it is right next to
 
 *View from their balcony after the hurricane*
 
-Long story short: their house was damaged. Not very badly, but badly enough to set them back considerably. Many of their former guests messaged us to find out how they were, and we decided that we could help them out by starting a fundrasing campaign.
+Long story short: their house was damaged. Not very badly, but badly enough to set them back considerably. Many of their former guests messaged us to find out how they were, and we decided that we could help them out by starting a fundraising campaign.
 
 I set up a profile on [GoFundMe](https://www.gofundme.com/baylac-family) and briefly told their story:
 
 ![baylac gofundme](/images/baylac2.png)
-*Snipshot of their GoFundMe profile, you can more on their story on their profile.*
+*Screenshot of their GoFundMe profile; you can read more about their story on their profile.*
 
-The Baylac family are so generous that they actually end up spending a considerable amount of money on their guests (taking them out to dinner etc.) Moreover, they refuse to take tips (a guest once resorted to leaving money under the pillow). This is very rare in Cuba. So I  was sure that if I found a way to get in touch with ex-clients of theirs, who I was sure appreciated them so much they'd help us raise the money they needed to repair the damages. But how?
+The Baylac family are so generous that they actually end up spending a considerable amount of money on their guests (taking them out to dinner etc.) Moreover, they refuse to take tips (a guest once resorted to leaving money under the pillow). This is very rare in Cuba. So I was sure that if I found a way to get in touch with ex-clients of theirs, they appreciated them so much that they'd help us raise the money they needed to repair the damages. But how?
 
 This is where [Guesty](https://www.guesty.com/) comes in. They have a function called the Guest Book, which keeps the contact details of the thousands of people that have stayed with us over time. I exported a list of around 60 phone numbers I had details for that had been at the Baylac family (Airbnb doesn't give you email).
 
-Now that I had the phone numbers, I needed to find a way to text them. For this I used [SMSGLOBAL](https://www.smsglobal.com/) who make it very easy to do this sort of thing. I sent out three waves of messages over the course of a weekend in September. Given the fact that Irma was all over the news, that the Baylac family is much loved and that people tend to look at their text messages, I got an increadible response rate. Out of the less than 60 people that we messaged, 60 of them donated over 800 EUR!
+Now that I had the phone numbers, I needed to find a way to text them. For this I used [SMSGlobal](https://www.smsglobal.com/) who make it very easy to do this sort of thing. I sent out three waves of messages over the course of a weekend in September. Given the fact that Irma was all over the news, that the Baylac family is much loved and that people tend to look at their text messages, I got an incredible response rate. Out of the less than 60 people that we messaged, 60 of them donated over 800 EUR!
 
 Unfortunately, GoFundMe and the transaction costs took a big bite out of the pool, but we managed to hand over to the family over 850 CUC. This they will use to get back on their feet, and to ensure more people can enjoy their hospitality!
 

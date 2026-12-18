@@ -9,14 +9,14 @@ series = ["Hacking","Statistics"]
 
 +++
 
-[Leaflet](https://rstudio.github.io/leaflet/) is a powerful tool for visualasing spatial data in R. However, after much googling I could not find an easy way to create a timeline to visualise changes in time. Therefore, I decided to create a simple shiny app that does it.
+[Leaflet](https://rstudio.github.io/leaflet/) is a powerful tool for visualising spatial data in R. However, after much googling I could not find an easy way to create a timeline to visualise changes in time. Therefore, I decided to create a simple shiny app that does it.
 
 ## Raw Android GPS Movements
 
 ### Code
-The code below takes raw location measurements from my Android phone visualises them over time. The size of the circle is the confidence interval of the measurement. Before you go and try to find me at those spots, I no longer live there!
+The code below takes raw location measurements from my Android phone and visualises them over time. The size of the circle is the confidence interval of the measurement. Before you go and try to find me at those spots, I no longer live there!
 
-``` {app}
+```r
 # this is a shiny web app. Save as app.r
 
 library(shiny)
@@ -75,6 +75,6 @@ shinyApp(ui = ui, server = server)
 
 ### App
 
-And this is what the application looks like ( I only start moving around 10 am):
+And this is what the application looks like (I only start moving around 10 am):
 
 <iframe src="https://sobrado.shinyapps.io/showcase/" style="border: none; width: 650px; height: 900px"></iframe>

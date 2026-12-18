@@ -17,7 +17,7 @@ series:
 
 *Co-written with Claude*
 
-In August 2019, Revolut froze my accounts (both personal and business) without warning. What followed was a year-long saga involving hundreds of documents, automated customer service responses with the same typo, false information from support agents, and eventually a county court claim that Revolut settled. I've never written about it publicly before. Now that Revolut has a UK banking license and a $45 billion valuation, it seems like a good time.
+In August 2019, Revolut froze my accounts (both personal and business) without warning. What followed was a year-long saga involving hundreds of documents, automated customer service responses with the same typo, false information from support agents, and eventually a county court claim that Revolut settled. I've never written about it publicly before. Now that Revolut has a UK banking licence and a $45 billion valuation, it seems like a good time.
 
 ## The Background
 
@@ -53,7 +53,7 @@ From October 11th, 2019 onwards, every single message I sent to Revolut was met 
 
 Note the "thatwe" typo. It appeared in every single response, confirming these were automated. I asked to close my account. Same response. I asked for an account statement. Same response. I told them I was filing a complaint with the Financial Ombudsman. Same response. I told them I was in financial hardship. Same response.
 
-I couldn't even find out which subscriptions were charging my frozen card or who was still paying into my Revolut account. Basic account statements, something Revolut was legally required to provide under the FCA's Banking Code of Business Sourcebook, were simply refused.
+I couldn't even find out which subscriptions were charging my frozen card or who was still paying into my Revolut account. Basic account statements, something Revolut was legally required to provide under the FCA's Banking: Conduct of Business Sourcebook, were simply refused.
 
 ## The Business Damage
 
@@ -73,7 +73,7 @@ Revolut's legal team finally engaged on July 7th, 2020, nearly eleven months aft
 
 I replied the next day, on July 8th. My letter was blunt: "Your response is regrettable and disappointing. I do not accept your offer." In their own defence filed on March 16th, Revolut had admitted the account balance was at least €3,629. The money was mine. I demanded the full balance, plus the £185 in court fees I'd already paid, plus the £500 they'd offered (a total of approximately €4,391) along with an up-to-date account statement, which they still hadn't provided.
 
-Three weeks later, on July 27th, Revolut came back with a revised offer: £3,445, the account balance plus court fees. Alongside it, they finally sent the transaction statement for the business account. It had taken Revolut nearly a year to fulfill its legal obligation to provide a customer with an account statement.
+Three weeks later, on July 27th, Revolut came back with a revised offer: £3,445, the account balance plus court fees. Alongside it, they finally sent the transaction statement for the business account. It had taken Revolut nearly a year to fulfil its legal obligation to provide a customer with an account statement.
 
 But the offer came with a settlement agreement that included a confidentiality clause: I would get my money back, but only if I agreed never to talk about what happened. There was no reason I should make "further contractual concessions simply to recover the amount standing to [my] credit in [my] account." This is why you rarely hear about these cases. Most people who settle sign the NDA, take their money, and stay silent. The company's reputation stays intact.
 
@@ -99,7 +99,7 @@ The FCA requires e-money institutions to provide account statements. Revolut sim
 
 ## Why I'm Writing This Now
 
-Revolut now has a UK banking license and is valued at $45 billion. It processes billions in transactions and serves millions of customers. It's a legitimate, important financial institution. But the structural incentives that led to my experience (where it was cheaper to stonewall a customer than to resolve their complaint) haven't fundamentally changed across the neobank sector.
+Revolut now has a UK banking licence and is valued at $45 billion. It processes billions in transactions and serves millions of customers. It's a legitimate, important financial institution. But the structural incentives that led to my experience (where it was cheaper to stonewall a customer than to resolve their complaint) haven't fundamentally changed across the neobank sector.
 
 The interesting thing about my case is how small it was. We're talking about a few thousand euros. Revolut's opening offer was £500, a fraction of what they owed, and it still took months of back-and-forth, a revised offer, a rejected settlement agreement, and multiple payment delays before I got my money back. Between external counsel, in-house lawyers, and the payments team, Revolut almost certainly spent more on legal fees engaging with my claim than the account balance was worth. The economics only make sense if you assume that 99% of people in my situation will give up. And they're probably right about that.
 

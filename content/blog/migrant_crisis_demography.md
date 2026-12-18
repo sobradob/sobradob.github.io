@@ -8,7 +8,7 @@ Categories = ["Politics"]
 
 In September, [images](http://www.theguardian.com/world/2015/sep/16/hungarian-riot-police-use-water-cannon-against-refugees)
 of anti-riot police in a standoff with desperate migrants were shown on television, inspiring many people to volunteer and even more people to chatter about the situation.
-Yet the problem with our handling of crises is that we often wait for one to happen before doing anything (even just notice something is amiss).
+Yet the problem with our handling of crises is that we often wait for one to happen before doing anything (even just to notice that something is amiss).
 Humans are vulnerable to [overlooking gradual phenomena](https://en.wikipedia.org/wiki/Psychophysics)
  with no easily distinguishable onset.
 There is an ongoing global demographic transition and it will influence most shifts in the next 25 years, be it in politics, business or international relations.
@@ -23,15 +23,16 @@ Since the dawn of civilisation the global population has always been young and g
 To feed the burgeoning developing world food production must increase until 2095 when fertility levels converge to replacement level.
 A failure to do so could lead to unprecedented famines. In the developed world political pressures raised by the care of the elderly will step into the limelight.
 By 2050 the number of workers per retiree will drop to below 2 in 35 (mostly European) countries.
-It is not difficult to concieve how this may lead to animosity within the working force in countries with significant wealth redistribution.
+It is not difficult to conceive how this may lead to animosity within the workforce in countries with significant wealth redistribution.
 On the other hand, China, traditionally reliant on familial support, faces the risk of millions of elders falling outside safety nets.
 Moreover, the economic and demographic asymmetry between the developed and the developing world will become an increasingly powerful driver of migration, much to the chagrin of politicians like [Viktor Orban](http://www.newser.com/article/b8cb3d73621b410f909328378387196d/the-latest-hungarys-viktor-orban-says-europe-should-not-use-migration-to-boost-population.html).
 Politically, we must be prepared for an inter-generational conflict with a multicultural twist.
-<center>![Evidence of conflict](https://lygsbtd.files.wordpress.com/2012/02/baby-boomer-cartoon-1qzbymy.jpg)</center>
 
-Businesswise, companies are scrambling to provide for the growing population of the developing world to make up for declining consumption in developed world.
+![Evidence of conflict](https://lygsbtd.files.wordpress.com/2012/02/baby-boomer-cartoon-1qzbymy.jpg)
+
+Businesswise, companies are scrambling to provide for the growing population of the developing world to make up for declining consumption in the developed world.
 More worryingly, consumer behaviour in the developed world is changing beyond what would be expected from demographic changes.
-Statistics show young people today are quite unlike young people in the 1970’s: much [less drugs, sex and rock-and-roll](http://www.economist.com/news/briefing/21606795-todays-young-people-are-held-be-alienated-unhappy-violent-failures-they-are-proving) (and cars, disposable income and alcohol).
+Statistics show young people today are quite unlike young people in the 1970s: much [less drugs, sex and rock-and-roll](http://www.economist.com/news/briefing/21606795-todays-young-people-are-held-be-alienated-unhappy-violent-failures-they-are-proving) (and cars, disposable income and alcohol).
 The businesses of tomorrow must either latch onto the growth of developing countries or to growth areas of the developed world (such as healthcare).
 ![Well behaved](http://cdn.static-economist.com/sites/default/files/imagecache/original-size/images/print-edition/20121027_BRC338_0.png "Alcohol use")
 

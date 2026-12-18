@@ -8,7 +8,7 @@ series = "Cuban Chapter"
 +++
 
 ## Aviacion de Cubana
-There was no toilet paper on the Russian-made Antonov 158 plane which took me and 15 other passengers to Havana. The Cuban state airline, Cubana de Aviacion, clearly does not need have to meet profitability targets. Even the dry sandwich they served tasted of an iron curtain.
+There was no toilet paper on the Russian-made Antonov 158 plane which took me and 15 other passengers to Havana. The Cuban state airline, Cubana de Aviacion, clearly does not have to meet profitability targets. Even the dry sandwich they served tasted of an iron curtain.
 
 Not unlike the other living political museum of China, immigration and customs is relatively straightforward. If you had to guess the political system of a country based on the border control procedures you’d probably guess the United States is authoritarian.
 
@@ -20,7 +20,7 @@ Leaving the country was another triumph of Marxist-Leninist philosophy. I show u
 
 *“They might not be in yet. Wait for half an hour.”*
 
-Worried I’ll end up like the hero of a tropical Kafka novel I start hassling the Copa employees in the next stall. They point me towards a small office in a hidden corridor. After walking in the employee takes my name and tells me my flight will leave at 8pm (it was 8 am). But I should come back in thirty minutes when her supervisor comes. My backpack was heavy with rum and cigars.
+Worried I’ll end up like the hero of a tropical Kafka novel I start hassling the Copa employees in the next stall. They point me towards a small office in a hidden corridor. After walking in the employee takes my name and tells me my flight will leave at 8pm (it was 8am). But I should come back in thirty minutes when her supervisor comes. My backpack was heavy with rum and cigars.
 
 *“Can I leave my bag here till then?”*  
 *“No”*
@@ -43,24 +43,24 @@ On June 12th 2016, the 58th year of the Revolution, 4 US airlines received permi
 
 ## Budget
 
-Cuba is surprisingly expensive, and not just for tourists but also for Cubans. Cubans love to talk about this. Blame the embargo (*“the longest lasting genocide in history”* we’re told by signs near Revolution Plaza). Blame state inefficiency. Blame the *Commandante*. There are a few token items the state provides inexpensively, as if to say *“well you might make 15 dollars a month, but an ice-cream at Coppelia costs 4 cents”*. Of course, you have to queue for these items. Queues are base egalitarianism, but I’ll talk about that later.
+Cuba is surprisingly expensive, and not just for tourists but also for Cubans. Cubans love to talk about this. Blame the embargo (*“the longest lasting genocide in history”* we’re told by signs near Revolution Plaza). Blame state inefficiency. Blame the *Comandante*. There are a few token items the state provides inexpensively, as if to say *“well you might make 15 dollars a month, but an ice-cream at Coppelia costs 4 cents”*. Of course, you have to queue for these items. Queues are base egalitarianism, but I’ll talk about that later.
 
-Thus prices just do not make sense to us yumas. You ride a bus in Havana for 0.40 national pesos ($0.016). They don’t even have coins that small in circulation, you have to buy them from the old men who specialise on collecting these coins. Havana residents do this to save the 0.60 you’d waste if you paid with a 1 peso coin each time on the bus, because you don’t get any change. How could you, if there are no peso cents in circulation?
+Thus prices just do not make sense to us yumas. You ride a bus in Havana for 0.40 national pesos ($0.016). They don’t even have coins that small in circulation, you have to buy them from the old men who specialise in collecting these coins. Havana residents do this to save the 0.60 you’d waste if you paid with a 1 peso coin each time on the bus, because you don’t get any change. How could you, if there are no peso cents in circulation?
 
 Whenever you want to get something cheap ask Cubans on the street how much they’d pay for it. Often you have to ask people what the proper question is. How much is the *maquina* (50 year old American car operating as a collective taxi) to Miramar is a lot better question than asking how much it costs to get to the Buena Vista Social Club concert. The latter question will probably get you some guy trying to hook you up with an overpriced taxi for a cut. Still, it isn’t a good question: all *maquinas* are 10 pesos (except when they charge 20) as all buses are 0.40 (except for the ones that are 1). This is blindingly obvious to all Cubans.
 
-For cheap food eat at small shacks that will give you some rice and beans with pork for a dollar. Or some tamales. Some juice at a place locals frequent in Havana centro is $0.08. A fancier place tourists go to the same juice will cost you a dollar. A cocktail is around $3 everywhere. A bottle of rum costs about the same everywhere.
+For cheap food eat at small shacks that will give you some rice and beans with pork for a dollar. Or some tamales. Some juice at a place locals frequent in Havana centro is $0.08. At a fancier place tourists go to, the same juice will cost you a dollar. A cocktail is around $3 everywhere. A bottle of rum costs about the same everywhere.
 
 Shop around for accommodation. Try to surround yourself with well-meaning Cubans. That will bring prices down. Try to avoid bad intentioned Cubans. They bring prices up. The latter will approach you if you look foreign enough. You should approach the former and be friendly enough.
 
-Most importantly, remember you aren’t in South East Asia. On a budget of five dollars a day in Havana means you’ll sleep in a park until someone takes pity on you. This will happen eventually though: Cubans know what it’s like not to have money.
+Most importantly, remember you aren’t in South East Asia. A budget of five dollars a day in Havana means you’ll sleep in a park until someone takes pity on you. This will happen eventually though: Cubans know what it’s like not to have money.
 
 ## Che
 Guevara is everywhere. His face adorns schools, party offices, buildings. Factories in his name produce everything from chocolate in Baracoa to nickel in Moa. How did the Argentine doctor/adventurer/revolutionary imagine the 58th year of the Revolution in 1958? Would he approve of fat tourists from the north wearing t-shirts with his face? No Cuban walks around with a Che Guevara t-shirt. For them, the revolutionary's face is the establishment. For the foreigner, Che is the souvenir, a 15 dollar t-shirt at Iberostar’s Daiquiri 5 star all-inclusive resort, useful for cliche pictures with a mojito on white sand beaches.
 
-What would Che say, the man who voluntarily went to cut sugar cane as a minister, about the gluttons and drunkards in the resorts? What would Che say, the man who sacrificed his life in belief of the new man and the Boliviarian dream of a united Latin-America, about his impersonators next to the Havana Capitolium hoping to earn a buck from the amused Gringos? What would Che say, the man who believed the Soviets were too materialistic, about what Cuban girls were willing to do in the nineties for a bar of soap and a new bra? About the today’s reggeaton videos and songs with expensive cars?
+What would Che say, the man who voluntarily went to cut sugar cane as a minister, about the gluttons and drunkards in the resorts? What would Che say, the man who sacrificed his life in belief of the new man and the Bolivarian dream of a united Latin-America, about his impersonators next to the Havana Capitolium hoping to earn a buck from the amused Gringos? What would Che say, the man who believed the Soviets were too materialistic, about what Cuban girls were willing to do in the nineties for a bar of soap and a new bra? About today’s reggaeton videos and songs with expensive cars?
 
-When is the last time anyone said *“Hasta la victoria siempre”* on the island? Today its *“Hasta que se seque el malecon”*.
+When is the last time anyone said *“Hasta la victoria siempre”* on the island? Today it’s *“Hasta que se seque el malecon”*.
 
 <iframe width="100%" height="315" src="https://www.youtube.com/embed/UpbfrdYCSXo" frameborder="0" allowfullscreen></iframe>
 
@@ -77,9 +77,9 @@ I could get used to Havana. I might even pick up a Cuban accent with some effort
 
 Cuba is a very erotic country. It helps that Cubans of both genders are noticeably good looking. Much of this has to do with history. Cubans are diverse, you can find everything from blondes with blue eyes to the most pristine ebony skin. Yet, the most exciting are the mixes. Dark skin and blue eyes. Natural afro-blondes. Olive skinned mulattas. Blondes with stereotypically black girl proportions.
 
-It also helps that these genetically gifted individuals live in a country which is the 58th year of the Revolution. The Revolution’s most famous success is that it built an admirable medical system, helping people stay healthy. The revolution’s most remarkable failures include an ineffective public transport system (encouraging walking and cycling) and ungenerous food distribution. This means people are also thin, healthy and sexy.
+It also helps that these genetically gifted individuals live in a country which is in the 58th year of the Revolution. The Revolution’s most famous success is that it built an admirable medical system, helping people stay healthy. The revolution’s most remarkable failures include an ineffective public transport system (encouraging walking and cycling) and ungenerous food distribution. This means people are also thin, healthy and sexy.
 
-This rainbow of good looking, healthy people live in a country where the temperature forces you to wear as little clothes as possible. And the dancing... It’s the sort of dancing that people in colder countries try to emulate after drowning their inhibitions with half a bottle of rum.It serves as a signal that they’d like to mate. There it is more natural, it feels less dirty.
+This rainbow of good looking, healthy people live in a country where the temperature forces you to wear as little clothes as possible. And the dancing... It’s the sort of dancing that people in colder countries try to emulate after drowning their inhibitions with half a bottle of rum. It serves as a signal that they’d like to mate. There it is more natural, it feels less dirty.
 
 It is hard not to fall in love with Cubans. They are not shy to show their love either, couples young and old sit together next to the sea in Havana and in parks at night and hold hands and kiss and demonstrate their love. What do other countries have against public displays of affection? Why is there shame in dancing and kissing publicly in some places but not others?
 
@@ -102,7 +102,7 @@ In Cuba it isn’t always a question of money. Sometimes something just isn’t 
 ## Gay and lesbian scene
 At night, there is a big crowd loitering behind a ministry on the Malecon in Havana. I ask a bystander:
 
-*“Why are so many people standing there?”*
+*“Why are so many people standing there?”*  
 *“Because they’re faggots.”*
 
 His friends laugh. They think it’s a funny response. I laugh too, partly because the response was so unexpected and partly because others are laughing. A voice in my head tells me I shouldn’t have. Then I feel proud for thinking that. I felt that the voice was evidence of my remarkable civility and tolerance. I felt pride for thinking I shouldn’t have done something I did without actually feeling any regret for the deed. So it goes.
@@ -113,7 +113,7 @@ A few days later I befriend a gay man in a bar. He tells me it is a particular s
 
 There’d be no assembly of gay hookers behind a ministry under Fidel. Fidel persecuted gays. But his brother Raul is in charge now. Raul’s daughter is a well-known advocate for gay rights. Gay and lesbian couples walk down the street holding hands. In the 58th year of the Revolution they’re no longer enemies of the state.
 
-*“We have the only gay president in the Americas. Everyone knows Raul is as gay as they get.”*-the man in the bar tells me. I wonder what Raul’s older brother would think about that.
+*“We have the only gay president in the Americas. Everyone knows Raul is as gay as they get.”* — the man in the bar tells me. I wonder what Raul’s older brother would think about that.
 
 ## Havana
 
@@ -121,9 +121,9 @@ Understanding Cuba is the key to understanding the history of the Americas. The 
 
 You can see the chronology of 500 years walking from Old Havana to Miramar. You’ll see the imperial palaces, the innumerable mansions of the roaring twenties and the Havana Hilton (now known as Habana Libre, the first seat of the Revolutionary government). You’ll walk past the crumbling houses in central Havana where the descendants of slaves live to this day, year 58 of the Revolution.
 
-Havana is a city that is shaped by its former wealth but is now poor and shabby. I doubt there is any place in the world with more Carrara marble other than Italy. It is the decaying Latin American aristocrat that Gabriel Garcia Marquez wrote about, except for the markedly Revolutionary flavour. Paradoxically, an important element of this flavour are the good looking American Cadillacs, Pontiacs, Lincolns and Chevrolets from the fifties, forties and even thirties. Detroit’s golden age hasn’t ended in Fidel’s Havana.
+Havana is a city that is shaped by its former wealth but is now poor and shabby. I doubt there is any place in the world with more Carrara marble outside Italy. It is the decaying Latin American aristocrat that Gabriel Garcia Marquez wrote about, except for the markedly Revolutionary flavour. Paradoxically, an important element of this flavour are the good looking American Cadillacs, Pontiacs, Lincolns and Chevrolets from the fifties, forties and even thirties. Detroit’s golden age hasn’t ended in Fidel’s Havana.
 
-But Havana is coming back and is being refurbished and restored. Will the Revolution be nothing more but one stop out of many on city tour in the future?
+But Havana is coming back and is being refurbished and restored. Will the Revolution be nothing more than one stop out of many on a city tour in the future?
 
 ## Internet
 
@@ -139,7 +139,7 @@ At night dozens of faces are lit up with screens, sat on benches, stairs next to
 
 He’s pointing at the gutter. I’m the only one that looks up to look at him. Everyone else’s expressionless blue face is staring at a screen.
 
-At the Union of Cuban Artists and Musicians I heard a famous Cuban troubadour sing about how people are in front of screens all the time nowadays. If only he knew I spend an hour mindlessly on my phone when I wake up. That’s 1/24th of my day. Approximately 1/16th of my time awake. That’s 15 days a year, half a month spent looking at pictures acquaintances on a holiday and reading about politics and whatever Snoop Dogg shares.
+At the Union of Cuban Artists and Musicians I heard a famous Cuban troubadour sing about how people are in front of screens all the time nowadays. If only he knew I spend an hour mindlessly on my phone when I wake up. That’s 1/24th of my day. Approximately 1/16th of my time awake. That’s 15 days a year, half a month spent looking at pictures of acquaintances on holiday and reading about politics and whatever Snoop Dogg shares.
 
 After a month with no internet connection I was looking forward to the news. I thought it would take me days to find out what happened in the world. It took me 15 minutes. I used to spend hours each day reading news. I was proud to consider myself well informed on current events. But I guess I’ve been reading the same articles over and over again. If I manage to shake the habit it will be thanks to a Cuban troubadour called Tony Avila.
 
@@ -156,10 +156,10 @@ This made me realise how insane the rest of the world is: we tolerate propaganda
 <iframe width="100%" height="360" src="https://www.youtube.com/embed/EJT0NMYHeGw" frameborder="0" allowfullscreen></iframe>
 
 ## Lines
-There is a big queue in Vedado, Havana, right off 23 and L. People are waiting in line. They are waiting for ice cream from Coppelia. Coppelia is the state run ice cream place. It is a big triump of the Revolution. There is a Coppelia in almost every town. Going to wait in line for ice cream is a good way to spend a weekend afternoon all across Cuba. Queues are characteristic of communist states, but are by no means limited to them.
+There is a big queue in Vedado, Havana, right off 23 and L. People are waiting in line. They are waiting for ice cream from Coppelia. Coppelia is the state run ice cream place. It is a big triumph of the Revolution. There is a Coppelia in almost every town. Going to wait in line for ice cream is a good way to spend a weekend afternoon all across Cuba. Queues are characteristic of communist states, but are by no means limited to them.
 
 When demand outstrips supply and the prices are fixed or there is no way to differentiate between consumers, queues happen. They happen at airports. In front of clubs. At supermarkets. Waiting in line is the basest form of egalitarianism. It is a horrible form of oppression which combines the notion that everyone in line is equally entitled to the good or service with a Darwinian struggle. Whoever is uncomfortable the longest gets what he wants. Survival of the fittest and the most committed. It is a reckless form of capitalism, where instead of paying with money, you pay with a percentage of your life.
 
-Usually, the queue doesn't last that long. Its just waiting for your turn for a few minutes. But , there is always uncertainty about whether you’ll get what you stand in line for. After all, people stand in line for scarce goods, so it might run out before you get there. The bastard child of musical chairs and Russian roulette. The longer the queue the greater the danger. Except you’re not going to waste the rest of your life. Only the next 10 minutes.
+Usually, the queue doesn't last that long. It’s just waiting for your turn for a few minutes. But there is always uncertainty about whether you’ll get what you stand in line for. After all, people stand in line for scarce goods, so it might run out before you get there. The bastard child of musical chairs and Russian roulette. The longer the queue the greater the danger. Except you’re not going to waste the rest of your life. Only the next 10 minutes.
 
 That is why old people don’t mind standing in line. You would think they would, given that they have less time left. But precisely because they’ve lived so long time isn’t worth as much to them. Young people are impatient. We don’t like to stand in line.
