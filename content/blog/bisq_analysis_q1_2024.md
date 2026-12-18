@@ -1,6 +1,6 @@
 ---
 title: Decentralised Bitcoin trading platform BISQ has hit record highs.
-description: Will we see a return of peer to peer trading?  
+description: Will we see a return of peer-to-peer trading?
 toc: true
 tags:
 - crypto
@@ -12,14 +12,14 @@ draft: false
 
 Last year [I wrote about](https://boazsobrado.com/blog/2023/09/17/a-quick-view-at-p2p-trading-volumes-on-bisq/) the problems peer-to-peer trading networks were facing. This quarter BISQ, a decentralised peer-to-peer network, has shattered all previous records.
 
-This quarter was its highest dollar volume quarter, lead high BTC/XMR volume.
+This quarter was its highest dollar-volume quarter, led by high BTC/XMR volume.
 
-![](/images/bisq_all_trades.png)
+![Bisq trade volume by quarter](/images/bisq_all_trades.png)
 
-But fiat volumes are at all time highs too, with tremendous growth in the BRL and EUR pairs.
+But fiat volumes are at all-time highs too, with tremendous growth in the BRL and EUR pairs.
 
-![](/images/bisq_fiat_trades.png)
+![Bisq fiat trade volume by currency](/images/bisq_fiat_trades.png)
 
-In terms of fiat payment methods, the rise of PIX in Brazil is worth pointing  out.
+In terms of fiat payment methods, the rise of PIX in Brazil is worth pointing out.
 
-![](/images/bisq_payment_method.png)
+![Bisq fiat trades by payment method](/images/bisq_payment_method.png)

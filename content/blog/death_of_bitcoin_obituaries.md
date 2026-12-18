@@ -1,6 +1,6 @@
 ---
 title: Is 2024 the year Bitcoin obituaries died?
-description: Every year commentators prophesise that bitcoin has died. This year no longer.
+description: Every year commentators prophesy that bitcoin has died. Not this year.
 toc: true
 tags:
 - crypto
@@ -11,7 +11,7 @@ images: /images/bitcoin_obituaries_chart.svg
 date: '2024-12-29T03:11:22+08:00'
 draft: false
 ---
-The chart tracks the frequency of "Bitcoin obituaries" - articles declaring Bitcoin's demise - from 2010 to 2024.
+The chart tracks the frequency of "Bitcoin obituaries" — articles declaring Bitcoin's demise — from 2010 to 2024.
 
 The number of such articles peaked dramatically in 2017 with 124 publications, coinciding with Bitcoin's first major price surge. Since then, obituaries have steadily declined, reaching just 2 articles in 2024 despite Bitcoin crossing $100,000.
 

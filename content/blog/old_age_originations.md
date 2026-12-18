@@ -1,6 +1,6 @@
 ---
 title: Old Age Originations
-description: Seventy year old Americans got a lot of mortgages in 2021. Why? And what does that mean for the future?
+description: Seventy-year-old Americans got a lot of mortgages in 2021. Why? And what does that mean for the future?
 toc: true
 tags:
 - opinion

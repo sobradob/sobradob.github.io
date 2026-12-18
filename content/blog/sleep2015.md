@@ -11,12 +11,12 @@ description="This year has been an adventure. I've been on three continents, cou
 This year has been an adventure. I've been on three continents, countless countries and dozens of cities.
 I thought it would be an interesting project to quantify it all by visualising on a map the places where I slept.
 This is the result:
+
 ![Asia](/images/Asia2015.png)
+
 ![EU](/images/EU2015.png)
+
 ![USA](/images/USA2015.png)
-
-imgLeft: images/USA2015.png
-
 
 In case you are interested in how I did it you can find the code below. I was inspired by [this](http://blog.revolutionanalytics.com/2015/11/marriott.html) blog post.
 
@@ -24,6 +24,7 @@ In case you are interested in how I did it you can find the code below. I was in
 library(readr)
 library(ggmap)
 library("shiny")
+library(threejs)
 
 days<-read_csv("daysinayear/days.csv")# spreadsheet with place in one column and days slept in another
 devtools::install_github("bwlewis/rthreejs")

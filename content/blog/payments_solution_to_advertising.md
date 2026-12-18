@@ -10,9 +10,9 @@ date: '2024-03-31T13:11:22+08:00'
 draft: false
 ---
 
-I really enjoyed [this](https://podcasts.apple.com/us/podcast/season-3-episode-7-the-evolving-ecommerce-advertising/id1423753783?i=1000650549817) Mobile Dev Memo podcast where Eric & Rishabh discuss the upcoming third party cookie depreciation and its consequences.
+I really enjoyed [this](https://podcasts.apple.com/us/podcast/season-3-episode-7-the-evolving-ecommerce-advertising/id1423753783?i=1000650549817) Mobile Dev Memo podcast where Eric & Rishabh discuss the upcoming third party cookie deprecation and its consequences.
 
-Winners of this new world will be the “walled compounds” of Facebook, Amazon and other major players. In other words, platforms that have a lot of first party data. Losers will be small publishers that lack it. The traffic of these small publishers will become significantly less valuable given with the loss of third party cookies. They can no longer be used for high value ad targeting.
+Winners of this new world will be the “walled compounds” of Facebook, Amazon and other major players. In other words, platforms that have a lot of first party data. Losers will be small publishers that lack it. The traffic of these small publishers will become significantly less valuable given the loss of third party cookies. They can no longer be used for high value ad targeting.
 
 One interesting topic that came up is the role of Shopify and other payments platforms. I’ve always thought that online payment providers are well positioned to solve marketing attribution problems, given that they are legally required to collect data on all transactions. Between Visa,  MasterCard, Shopify and Stripe it's entirely possible to get the single most important information advertisers need to know:
 -  WHO bought

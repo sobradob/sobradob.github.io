@@ -38,7 +38,7 @@ Watching this was a lot of fun. Big cult following at the cinema, the audience w
 
 <iframe width="100%" height="315" src="https://www.youtube.com/embed/G7HkBDNZV7s" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 
-A Tartantino classic. Some say its his best, but apparently if you say this to Quentin's face he'll get angry at you.
+A Tarantino classic. Some say it's his best, but apparently if you say this to Quentin's face he'll get angry at you.
 
 ## Triangle of Sadness
 
@@ -46,7 +46,7 @@ A Tartantino classic. Some say its his best, but apparently if you say this to Q
 
 Contemporary Swedish film. A bit overexplained and too long.
 
-## El Patron
+## El buen patrón
 
 
 <iframe width="100%" height="315" src="https://www.youtube.com/embed/o0iZkyB7c0I" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
@@ -60,13 +60,13 @@ Really enjoyed this Spanish film about a morally questionable corporate leader o
 
 Strange but enjoyable Jordan Peele film.
 
-## Top Gun
+## Top Gun: Maverick
 
 <iframe width="100%" height="315" src="https://www.youtube.com/embed/giXco2jaZ_4" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 
 Mr Cruise does the usual stunts.
 
-## In the mood for love
+## In the Mood for Love
 
 <iframe width="100%" height="315" src="https://www.youtube.com/embed/m8GuedsQnWQ" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 

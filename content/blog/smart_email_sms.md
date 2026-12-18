@@ -12,9 +12,9 @@ draft: false
 ---
 
 
-I face the following problem: I get a lot of similarly formatted emails that require some sort of action that can in theory be easily automated. For example, I get Woocommerce order notifications that I want to forward selectively to my team via SMS.
+I face the following problem: I get a lot of similarly formatted emails that require some sort of action that can in theory be easily automated. For example, I get WooCommerce order notifications that I want to forward selectively to my team via SMS.
 
-It turns out there is no Gmail extension that will help you do that (or at least I didn't find anything like it). A better programmer would alter the php code of the Woocommerce site to interact with the API of a service like [SMSGLOBAL](https://www.smsglobal.com/). I couldn't quite wrap my head around the php code, and it didn't really solve the issue of the other types of emails I get that require relatively automation.
+It turns out there is no Gmail extension that will help you do that (or at least I didn't find anything like it). A better programmer would alter the PHP code of the WooCommerce site to interact with the API of a service like [SMSGLOBAL](https://www.smsglobal.com/). I couldn't quite wrap my head around the PHP code, and it didn't really solve the issue of the other types of emails I get that require relatively simple automation.
 
 For example, if you get an email from someone asking you a question in Spanish, why would you send them an "out of office" email in English?
 
@@ -106,15 +106,15 @@ function(resultMessage){
 
 ```
 
-I wrapped these functions together in a script and tested it on my laptop. It worked well! Using SMSGLOBAL all I need to do is send the message to a particular email and my team members will recieve it via sms.
+I wrapped these functions together in a script and tested it on my laptop. It worked well! Using SMSGLOBAL all I need to do is send the message to a particular email and my team members will receive it via SMS.
 
-Then I set up an R Studio AWS instance using [this amazing guide](http://www.louisaslett.com/RStudio_AMI/).
+Then I set up an RStudio AWS instance using [this amazing guide](http://www.louisaslett.com/RStudio_AMI/).
 
-However, when I first tested my script I ran into authentification issues. I managed to solve it based on googling around and finding this post on [Oauth tokens generated server side](https://support.rstudio.com/hc/en-us/articles/217952868-Generating-OAuth-tokens-from-a-server).
+However, when I first tested my script I ran into authentication issues. I managed to solve it based on googling around and finding this post on [OAuth tokens generated server side](https://support.rstudio.com/hc/en-us/articles/217952868-Generating-OAuth-tokens-from-a-server).
 
 Finally I set up [CronR](https://github.com/bnosac/cronR) to check my emails every fifteen minutes and send out the email.
 
-I am quite pleased at myself about this because:
+I am quite pleased with myself about this because:
 
 1.  This is my first script continuously running on the cloud.
 2.  It opens the door to a lot of automation of tedious tasks.

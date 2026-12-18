@@ -37,13 +37,13 @@ You quickly realise that users with the highest lifetime value are those who do 
 
 While you originally envisaged people leaving their stuff at your storage facility for a few weeks or maximum months, you now have clients who are paying to leave their belongings at your venue for years. Moreover, the longer you are in business, the greater the share of these users. Because your costs associated with these users are next to zero (you are not spending money servicing or marketing to them), you quickly understand that 80% of your profits come from them.
 
-This is puzzling. Your pricing is not designed for long term storage. In the same way that hotels would be an extremely expensive place to stay for a year or a taxi would be expensive way to go from New York to Los Angeles. Your pricing was designed with new customers with short term needs, not long-staying repeat customers who continuously roll over their three month contracts.
+This is puzzling. Your pricing is not designed for long term storage. In the same way that hotels would be an extremely expensive place to stay for a year or a taxi would be an expensive way to go from New York to Los Angeles. Your pricing was designed for new customers with short term needs, not long-staying repeat customers who continuously roll over their three month contracts.
 
 ##  Data Driven User Research
 
 You try to understand these customers better, so you send them questionnaires, offering to raffle a $50 Amazon voucher as an incentive to reply. The good news is that they are mostly happy with your service, which is perhaps not that surprising given that they are loyal customers. Some of them are just forgetful or lazy. But often their personal stories are shrouded in sadness. Some of them unexpectedly had to leave the country due to the illness or death of a loved one and have not been able to return. Others are going through difficult divorces or convoluted legal cases. Some are even dealing with the threat of homelessness. They often have financial problems, but they are almost never late with payments, because they cannot afford to lose their belongings.
 
-These clients are generally older and less wealthy than your first customer, the Chinese student. You look through your records, and you notice that while you were acquiring many student new customers from Facebook & Google initially, over time the advertising platforms started bringing you these older, less financially stable users. You fed the black-box algorithms information on who your best customers were and they delivered.
+These clients are generally older and less wealthy than your first customer, the Chinese student. You look through your records, and you notice that while you were acquiring many new student customers from Facebook & Google initially, over time the advertising platforms started bringing you these older, less financially stable users. You fed the black-box algorithms information on who your best customers were and they delivered.
 
 You consider re-architecting prices to be more "fair" to these customers, but you then realise that given your operational expenses you couldn't really compete on price with long-term storage venues. Moreover, your revenues and profits depend greatly on the fees paid by these users. If you mess up the pricing too badly, you might not be able to pay your mortgages and employees.
 
@@ -53,7 +53,7 @@ Do you have to do anything? Your customers seem happy with your service, even if
 
 Do you kick them out by setting hard limits on how long they can leave their things at your venue? Surely that would be worse for them in the short term. Would it really help them long term? Would they appreciate it? Perhaps leaving things for years at your storage facility is a bad option, but the best of many bad options.
 
-Do you review your pricing, and risk losing the profitability that allows you to keep the bank and your employees happy. How do you juggle your obligations to your customers, creditors and employees? Or do you instead lean into this insight and start advertising near courthouses and hospitals? Google and Facebook were already kind-of doing a version of this for you, without you even knowing it.
+Do you review your pricing, and risk losing the profitability that allows you to keep the bank and your employees happy? How do you juggle your obligations to your customers, creditors and employees? Or do you instead lean into this insight and start advertising near courthouses and hospitals? Google and Facebook were already kind-of doing a version of this for you, without you even knowing it.
 
 ## Lessons from the mode customer
 
@@ -63,7 +63,7 @@ Many businesses including gyms, food delivery providers, online games, casinos,�
 
 The mode customer goes to the gym he pays for, drinks a few beers a week and pays off his credit card on time. But some customers never go to the gym they pay for, drink multiple beers a day, pay exorbitant fees to keep their credit card balances and have dozens of forgotten online subscriptions. 
 
-Often customers are seemingly worse off for it, but businesses cannot survive without them. Is it the duty of businesses to ensure that their customers are using the products "properly"? Is it exploitative to explicitly seek out and advertise to these customers ? What is the ethical thing to do? And what if the ethical course of action undermines your livelihood and that of many others?
+Often customers are seemingly worse off for it, but businesses cannot survive without them. Is it the duty of businesses to ensure that their customers are using the products "properly"? Is it exploitative to explicitly seek out and advertise to these customers? What is the ethical thing to do? And what if the ethical course of action undermines your livelihood and that of many others?
 
 ## Lifeline: Phone-a-friend
 
@@ -87,15 +87,15 @@ Keep in mind, once the refusal happens, the person loses agency and the ability 
 
 ## Protecting you from Credit Cards
 
-Today, many Americans struggle with credit card debt. I wouldn't be surprised if people consider credit cards as a prime example of an exploitative product. The Federal Reserve recently[  published a paper](https://www.federalreserve.gov/econres/feds/who-pays-for-your-rewards-redistribution-in-the-credit-card-market.htm) claiming that credit card rewards are a wealth redistribution programme from the poor and uneducated to the wealthy educated to the tune of $15bn dollars a year. Lenders have been viewed since time immemorial as exploitative and preying upon the vulnerable.
+Today, many Americans struggle with credit card debt. I wouldn't be surprised if people consider credit cards as a prime example of an exploitative product. The Federal Reserve recently [published a paper](https://www.federalreserve.gov/econres/feds/who-pays-for-your-rewards-redistribution-in-the-credit-card-market.htm) claiming that credit card rewards are a wealth redistribution programme from the poor and uneducated to the wealthy educated to the tune of $15bn a year. Lenders have been viewed since time immemorial as exploitative and preying upon the vulnerable.
 
 But up until the 1970s, half of Americans were completely "protected" from credit cards. Most financial institutions simply refused to offer credit to women. Lenders simply believed that they "knew better" than women with regards to their ability to repay. Some lenders viewed women as "high risk" borrowers, some simply thought it was "immoral" to lend to women lest they fall into a debt trap, given how they are the "weaker gender". 
 
 In 1976 the New York Times [wrote that](https://www.nytimes.com/1976/10/10/archives/more-women-are-buying-cars-on-credit-and-lenders-cite-good-payment.html?searchResultPosition=20):
 
->"For example, the senior vice president of a major bank in Kansas City said that the bank would take into account, in a negative way, the fact that a married woman had small children "because if the children were sick, the wife, might have to stay home from work to take care of them."
+>"For example, the senior vice president of a major bank in Kansas City said that the bank would take into account, in a negative way, the fact that a married woman had small children 'because if the children were sick, the wife, might have to stay home from work to take care of them.'"
 
-It was only the 1974 Equal Credit Opportunity Act (signed by President Ford, pictured above) that banned discrimination based on gender that women started getting credit cards en masse. Today women have more credit cards than men. Are they better off for it? I would argue that women having to access credit facilities outweighs the negatives of many women falling into credit card debt.
+It was only after the 1974 Equal Credit Opportunity Act (signed by President Ford, pictured above) banned discrimination based on gender that women started getting credit cards en masse. Today women have more credit cards than men. Are they better off for it? I would argue that women having access to credit facilities outweighs the negatives of many women falling into credit card debt.
 
 ## Drawing the line
 
@@ -115,13 +115,13 @@ If we view as "guilty" those users that use the product or service inadequately,
 
 This places a high value on the freedom of the casual drinker to have a pint relative to the harm caused by serving the alcoholics. This is more-or-less the Western liberal tradition, which places a strong onus on the individual to decide what is best for him or herself. Bartenders should only refuse drinks to the drunkest of patrons, those that are likely to be a nuisance to others. 
 
-The "freedom" of millions of individuals to occasionally drink pint of beer or a punt on sports should not be infringed in order to "protect" the thousands that struggle with addiction. Gambling, moneylending and drinking are perhaps viewed as distasteful and unethical, with critics advocating for onerous regulation and taxes, but outright bans are seldom called for. 
+The "freedom" of millions of individuals to occasionally drink a pint of beer or have a punt on sports should not be infringed in order to "protect" the thousands that struggle with addiction. Gambling, moneylending and drinking are perhaps viewed as distasteful and unethical, with critics advocating for onerous regulation and taxes, but outright bans are seldom called for. 
 
-This is by no means a flawless approach. It is not hard to find logical inconsistencies in how it is applied. For instance, why do most countries allow people to sell and consume hard liquor, but not marihuana, LSD or MDMA? It is hard to argue from a public health perspective that alcohol is safer than those substances. Moreover, the human costs to this tradition are high. In the United Kingdom, there were nearly ten thousand alcohol deaths due to [alcohol-specific causes](https://www.ons.gov.uk/peoplepopulationandcommunity/birthsdeathsandmarriages/deaths/bulletins/alcoholspecificdeathsintheuk/2021registrations#:~:text=Scotland%20and%20Northern%20Ireland%20were,deaths%20per%20100%2C000%20persons%2C%20respectively.), which is a rate of 14.8 per 100000. This means that 1.76% of all deaths in the UK are alcohol related.
+This is by no means a flawless approach. It is not hard to find logical inconsistencies in how it is applied. For instance, why do most countries allow people to sell and consume hard liquor, but not marihuana, LSD or MDMA? It is hard to argue from a public health perspective that alcohol is safer than those substances. Moreover, the human costs to this tradition are high. In the United Kingdom, there were nearly ten thousand deaths due to [alcohol-specific causes](https://www.ons.gov.uk/peoplepopulationandcommunity/birthsdeathsandmarriages/deaths/bulletins/alcoholspecificdeathsintheuk/2021registrations#:~:text=Scotland%20and%20Northern%20Ireland%20were,deaths%20per%20100%2C000%20persons%2C%20respectively.), which is a rate of 14.8 per 100000. This means that 1.76% of all deaths in the UK are alcohol related.
 
 ## The Haram way
 
-In Saudi Arabia, much fewer people suffer from alcoholism. In fact, only about 0.35% of deaths are [alcohol related](https://www.mpowerwellness.com/blog/alcohol-abuse-statistics), but it is hard to find accurate statistics. This is because Islam forbids gambling, credit and the consumption of alcohol. 
+In Saudi Arabia, far fewer people suffer from alcoholism. In fact, only about 0.35% of deaths are [alcohol related](https://www.mpowerwellness.com/blog/alcohol-abuse-statistics), but it is hard to find accurate statistics. This is because Islam forbids gambling, credit and the consumption of alcohol. 
 
 What these behaviours seem to have in common is that they offer a little benefit to many, but tremendous harm to a few. Islam seems to have decided that these behaviours and their commercialisation should be forbidden. The interests of a minority of potentially vulnerable individuals are placed ahead of the mode user. Translating it to Blackstone's formulation:
 
@@ -131,9 +131,9 @@ This places a much higher value on the potential harm caused to the alcoholic th
 
 ## The Costs of Compliance
 
-Alcohol-related deaths are much lower in Saudi Arabia. But they aren't at zero either. Legal bans enforced by state violence are insufficient to get rid of social problems like alcoholism, drug abuse, moneylending, prostitution or gambling. In fact, the American Prohibition and War on Drugs shows that the violent enforcement of such bans have negative externalities, such as an uptick in violence and organised crime. 
+Alcohol-related deaths are much lower in Saudi Arabia. But they aren't at zero either. Legal bans enforced by state violence are insufficient to get rid of social problems like alcoholism, drug abuse, moneylending, prostitution or gambling. In fact, the American Prohibition and War on Drugs show that the violent enforcement of such bans has negative externalities, such as an uptick in violence and organised crime. 
 
-Saudi alcohol abstinence is primarily religious and cultural, not legal. Muslims in the UK are much less likely to drink alcohol than non-Muslims, even though alcohol consumption is legal. Greece and Italy, two countries with a long tradition of alcohol consumption, have [even lower alcohol related death rates](https://ourworldindata.org/alcohol-consumption) than Saudi Arabia. Cultural norms can bias towards abstinence (e.g. Saudi) , moderate consumption (e.g. Greece, Italy or Japan) or excessive consumption (e.g. Belarus).
+Saudi alcohol abstinence is primarily religious and cultural, not legal. Muslims in the UK are much less likely to drink alcohol than non-Muslims, even though alcohol consumption is legal. Greece and Italy, two countries with a long tradition of alcohol consumption, have [even lower alcohol related death rates](https://ourworldindata.org/alcohol-consumption) than Saudi Arabia. Cultural norms can bias towards abstinence (e.g. Saudi), moderate consumption (e.g. Greece, Italy or Japan) or excessive consumption (e.g. Belarus).
 
 Moreover, centrally imposed restrictions can be too rigid for the realities of the world. Alcohol, gambling and moneylending are known to cause dependence in some individuals. But is the same true for eating pork? What about issuing bonds? Credit plays a different role today than when the Quran was written. Limiting people's access to credit can place them at a severe disadvantage. Indeed, today even Saudi Arabia has a central bank. At the end of the day, individuals need to be able to make their own decisions given the necessity of circumstances. The Quran in fact [recognises this](https://legacy.quran.com/2/173):
 
@@ -141,7 +141,7 @@ Moreover, centrally imposed restrictions can be too rigid for the realities of t
 
 ## Heuristics for drawing the line
 
-We have digressed a bit from the original moral dilemma, which is "when should you refuse your customer's service if you suspect they are using your goods or services in a way that is detrimental to them". I don't think I have the answer, but here are a few heuristics I'll follow:
+We have digressed a bit from the original moral dilemma, which is "when should you refuse service to your customer if you suspect they are using your goods or services in a way that is detrimental to them". I don't think I have the answer, but here are a few heuristics I'll follow:
 
 1.  Do not set out to exploit. 
 

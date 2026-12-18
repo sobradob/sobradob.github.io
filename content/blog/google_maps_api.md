@@ -7,10 +7,10 @@ Categories = ["R","Maps"]
 series = "Hacking"
 +++
 A few friends and I are involved in the Budapest public bicycle data science [competition](https://dms.sztaki.hu/bubi/#/app/home). As of right now we are in the top ten, although in all honesty, it hasn't really started yet.
-We signed a non-disclosure agreement, so I cannot really share any cool details. What I can share however, is the function I wrote in R to get calculate the distances and duration of bike trips using Google Maps' [API](https://developers.google.com/maps/?hl=en).
+We signed a non-disclosure agreement, so I cannot really share any cool details. What I can share, however, is the function I wrote in R to calculate the distances and duration of bike trips using Google Maps' [API](https://developers.google.com/maps/?hl=en).
 
 ```
-#distance calucations
+#distance calculations
 #### This script uses RCurl and RJSONIO to download data from Google's API
 
 library(RCurl)
@@ -42,4 +42,4 @@ DistDur <- function(address,time = as.integer(Sys.time()),mode, return.call = "j
   return(address)
 }
 ```
-The code itself is quite simple, but its my first time using the Google Maps API and I was amazed by how easy it was. This and more can be found on my [Github](www.github.com/sobradob).
+The code itself is quite simple, but it's my first time using the Google Maps API and I was amazed by how easy it was. This and more can be found on my [GitHub](https://github.com/sobradob).

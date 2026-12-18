@@ -15,7 +15,7 @@ draft: false
 
 *This post was co-written with [Claude Code](https://claude.ai/code).*
 
-I wanted to track my screen time across all my devices in a way that I actually owned the data. Apple's built-in Screen Time is fine, but you can't export it, query it, or build custom visualizations. So I sat down with Claude (in Claude Code) and we built a system that extracts screen time data from both my Mac and iPhone, stores it in a simple CSV, and runs automatically every few hours.
+I wanted to track my screen time across all my devices in a way where I actually owned the data. Apple's built-in Screen Time is fine, but you can't export it, query it, or build custom visualizations. So I sat down with Claude (in Claude Code) and we built a system that extracts screen time data from both my Mac and iPhone, stores it in a simple CSV, and runs automatically every few hours.
 
 This post documents exactly how we did it, so you can replicate it yourself.
 

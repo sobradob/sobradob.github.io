@@ -15,7 +15,7 @@ A bitcoin vanity address is an address that starts in a particular way. Here is 
 
 Once I saw these addresses exist, I obviously wanted one. There are many websites that help you generate a vanity address, however it involves a trusted third party. Nick Szabo doesn't like [trusted third parties](https://nakamotoinstitute.org/trusted-third-parties/).
 
-There are [clear, up to date instructions](https://99bitcoins.com/how-to-get-a-custom-bitcoin-address/) on how to do this on Windows. The only thing I found on Mac was [this](http://www.stanley-adams.co.uk/2013/12/custom-vanity-bitcoin-address/) blogpost from 2013. I thought I'd write slightly more up to date version of what worked for me. I'd like to point out that I'm merely following instructions and stumbling through things, so do not think of this as an authoritative source.
+There are [clear, up to date instructions](https://99bitcoins.com/how-to-get-a-custom-bitcoin-address/) on how to do this on Windows. The only thing I found on Mac was [this](http://www.stanley-adams.co.uk/2013/12/custom-vanity-bitcoin-address/) blogpost from 2013. I thought I'd write a slightly more up-to-date version of what worked for me. I'd like to point out that I'm merely following instructions and stumbling through things, so do not think of this as an authoritative source.
 
 I already had homebrew installed, so I simply ran:
 
@@ -24,7 +24,7 @@ brew install pcre pcre++ openssl
 
 ```
 
-This first updated homebrew and installed the missing dependencies, with the exception of "pcre++". I then checked the version of 'openssl', which looked fine given how old the Github of the vanity gen software was. I ignored all the other bits regarding paths, assuming it would work without it. It did.
+This first updated homebrew and installed the missing dependencies, with the exception of "pcre++". I then checked the version of 'openssl', which looked fine given how old the GitHub of the vanity gen software was. I ignored all the other bits regarding paths, assuming it would work without it. It did.
 
 Next I ran
 
@@ -33,11 +33,11 @@ git clone https://github.com/samr7/vanitygen.git
 
 ```
 
-Then, following instructions I opened `pattern.h` and change the line "#define INLINE inline" to "#define INLINE". Subsequently I opened Makefile in TextEdit, and removed the following lines:
+Then, following instructions I opened `pattern.h` and changed the line "#define INLINE inline" to "#define INLINE". Subsequently I opened Makefile in TextEdit, and removed the following lines:
 
 ```
 LIBS=-lpcre -lcrypto -lm -lpthread
-CFLAGS=-ggdb -o3 -Wall
+CFLAGS=-ggdb -O3 -Wall
 
 ```
 
@@ -51,7 +51,7 @@ CFLAGS=-ggdb -O3 -Wall -Qunused-arguments $(INCPATHS) $(LIBPATHS)
 
 ```
 
-Then I stepped into terminal, into the source file where all the cloned files were and ran `make all`. The next step was simply to run:
+Then I stepped into terminal, into the source folder where all the cloned files were and ran `make all`. The next step was simply to run:
 
 ```
 ./vanitygen 1Boaz

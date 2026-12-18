@@ -4,7 +4,7 @@ draft = false
 title = "You are wasting your time with spreadsheets"
 tags = ["R"]
 Categories = ["R","Excel"]
-series = "hacking"
+series = "Hacking"
 +++
 
 <p>This week I had an interesting conversation (as interesting as these conversations can get) about the use of spreadsheets in business. I am still a little bit surprised by how often they are used for things they are not really good for. Now, I don’t want to write about how there are <a href="http://blog.revolutionanalytics.com/2014/10/why-r-is-better-than-excel.html">better alternatives to spreadsheets</a>. Instead, I’d like to illustrate how powerful non-spreadsheet tools are by describing a task I completed this week using R.</p>
@@ -90,7 +90,7 @@ aggr&lt;-function(x){
 }
 
 
-#and most of the magic happens here: the C++ code under dplyr's hood rapidly and efficienly aggregates the information needed
+#and most of the magic happens here: the C++ code under dplyr's hood rapidly and efficiently aggregates the information needed
 newdf&lt;-olddf %&gt;% group_by(email) %&gt;% summarise(source = aggr(source),
                                               first  = mstcmn(first_name),
                                               last  = mstcmn(last_name),
@@ -135,6 +135,6 @@ newdf&lt;-olddf %&gt;% group_by(email) %&gt;% summarise(source = aggr(source),
 </tr>
 </tbody>
 </table>
-<p>I also recreated people’s names based on their emails if their names were missing, as most professional emails in the format: <a href="mailto:firstname.lastname@email.com">firstname.lastname@email.com</a>.</p>
+<p>I also recreated people’s names based on their emails if their names were missing, as most professional emails are in the format: <a href="mailto:firstname.lastname@email.com">firstname.lastname@email.com</a>.</p>
 <p>Then I used the <a href="https://cran.r-project.org/web/packages/genderizeR/genderizeR.pdf">genderizeR</a> package to add a column with people's titles: Mr or Ms based on their name.</p>
 <p>Try doing this on a spreadsheet. I guess the main argument of this post is: don't use spreadsheets for more than what they are for.</p>

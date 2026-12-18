@@ -15,13 +15,13 @@ draft: false
 
 As a small business owner keeping track of things can be surprisingly difficult: how you spend your money, who owes you money, who you owe money, what are your expenses, margins, operating costs...
 
-If you have multiple revenue streams from multiple platforms, you can quickly reach a point where you ignore basic things, like for example how much you are making exactly. Specially when you are focused on numerous other things as you try to scale your business. I am guilty of having neglected this in the past.
+If you have multiple revenue streams from multiple platforms, you can quickly reach a point where you ignore basic things, like for example how much you are making exactly. Especially when you are focused on numerous other things as you try to scale your business. I am guilty of having neglected this in the past.
 
-To give the reader some context: I run tourism focused e-commerce websites, such as [ZunZunCar.com](www.zunzuncar.com) and [CubaBackpacker.com](www.cubabackpacker.com).
+To give the reader some context: I run tourism focused e-commerce websites, such as [ZunZunCar.com](https://www.zunzuncar.com) and [CubaBackpacker.com](https://www.cubabackpacker.com).
 
-My process for knowing my numbers was to create a spreadsheet every month, where I exported data from my websites, my property management software, my email and my bank, in order to get an idea of where the business was standing. The problem with this process is that it is boring, took a lot of time and I ended up not doing it as often as I should've and was "flying in the dark" often.
+My process for knowing my numbers was to create a spreadsheet every month, where I exported data from my websites, my property management software, my email and my bank, in order to get an idea of where the business was standing. The problem with this process is that it was boring, took a lot of time and I ended up not doing it as often as I should've and was "flying in the dark" often.
 
-Hence, my goal was to create a set of automatic reports that allowed me see exactly how much money we were making, where the expenses were going, and automate away as much of my work as possible. In particular, I wanted to know:
+Hence, my goal was to create a set of automatic reports that allowed me to see exactly how much money we were making, where the expenses were going, and automate away as much of my work as possible. In particular, I wanted to know:
 
 -   how much we were making in commissions with the transportation business
 -   how much we were making in commissions with the accommodation business
@@ -30,11 +30,11 @@ Hence, my goal was to create a set of automatic reports that allowed me see exac
 How I built it
 --------------
 
-I had already created an AWS instance following [this guide](http://www.louisaslett.com/RStudio_AMI/) when I [automated away some of my emails](http://boazsobrado.com/blog/2018/11/08/a-smart-email-sms-bot-on-aws-using-r/). Now I had to put it to work.
+I had already created an AWS instance following [this guide](http://www.louisaslett.com/RStudio_AMI/) when I [automated away some of my emails](/blog/2018/11/08/automating-sms-email/). Now I had to put it to work.
 
 The process would be the following:
 
-1.  Get the data (via API's and/or email)
+1.  Get the data (via APIs and/or email)
 2.  Process the data
 3.  Create reports.
 4.  Schedule & email reports
@@ -66,16 +66,16 @@ getBeds24Data <-function(username = property_mgmt$username,
 
 ```
 
-Luckily most API's were similarly easy to deal with.
+Luckily most APIs were similarly easy to deal with.
 
 However, the Woocommerce bookings were a bit more complicated to get, because all the relevant information (client name, product booked, etc.) was scattered across a wide range of SQL tables that had to be joined together to get all the relevant information.
 
-At this point I also decided to add products to my site programmatically, and I managed to break my website a few times. This is how I discovered that `RMySQL`'s `dbWriteTable()` function ads a column with row-numbers by default, and that that broke the PHP functions which make my website usable. Fortunately, I managed to fix it within a few (panicked) minutes.
+At this point I also decided to add products to my site programmatically, and I managed to break my website a few times. This is how I discovered that `RMySQL`'s `dbWriteTable()` function adds a column with row-numbers by default, and that that broke the PHP functions which make my website usable. Fortunately, I managed to fix it within a few (panicked) minutes.
 
 Processing the data
 -------------------
 
-Now that the data is in R, it must be cleaned and processed in order to create meaningful reports. This can be a tedious task but oddly satisfying task. Anyone who is used to dealing with data can attest to this.
+Now that the data is in R, it must be cleaned and processed in order to create meaningful reports. This can be a tedious but oddly satisfying task. Anyone who is used to dealing with data can attest to this.
 
 An example: In the case of the data from ZunZunCar.com this involved joining and cleaning 7 different SQL tables in both long and wide formats in order to get the following information:
 
@@ -88,7 +88,7 @@ An example: In the case of the data from ZunZunCar.com this involved joining and
 
 I found that a lot of data was missing from the property management system because the iCAL connection between Airbnb and Beds24 did not pass on information on the price of the booking. Airbnb has an API, but it isn't public, so I cannot access it that way.
 
-What ended up doing is creating a function to read my emails using the `gmailR` package, to extract the information from Airbnb's booking confirmation email:
+What I ended up doing was creating a function to read my emails using the `gmailr` package, to extract the information from Airbnb's booking confirmation email:
 
 ```
 # a function to look through emails to find out AIRBNB total payout in USD given that it isn't passed through iCAL connections
@@ -118,10 +118,10 @@ getAirbnbPayout <- function(resCode = "HMAKQYK4NQ"){
 Creating reports
 ----------------
 
-Here I used the `Rmarkdown` to create html documents. Here is an example of an .RMD file that generate an email every month to our affiliates:
+Here I used R Markdown to create html documents. Here is an example of an .Rmd file that generates an email every month to our affiliates:
 
-```
-{r setup, include=FALSE}
+````
+```{r setup, include=FALSE}
 knitr::opts_chunk$set(echo = TRUE)
 
 library(RMySQL)
@@ -130,6 +130,7 @@ library(tibbletime)
 library(dplyr)
 library(kableExtra)
 library(openxlsx)
+```
 
 Dear Affiliate Partner,
 
@@ -137,7 +138,7 @@ For this month from `r monthStart` to `r monthEnd` we've **completed** the follo
 
 The rows in red were either cancelled (for example due to cancelled flights) or not fulfilled (e.g. last minute viazul tickets which we couldn't buy).
 
-{r, echo=F, warning=FALSE}
+```{r, echo=F, warning=FALSE}
 
 options(knitr.kable.NA = '')
 
@@ -184,6 +185,7 @@ presentBookings %>%
   knitr::kable(booktabs = T) %>%
   kable_styling() %>%
   row_spec(which(presentBookings$woo_status %in% c("on-hold","cancelled")), bold = T, color = "white", background = "red")
+```
 
 Our total debt to you for the month of July is `r presentBookings %>% filter(woo_status %in% c("processing","completed")) %>% summarise(sum(affiliateCost)) %>% pull()` USD.
 
@@ -191,15 +193,14 @@ We've registered `r futureBookings %>% summarise(n()) %>% pull()` bookings from 
 
 All the best,
 ZZC team
-
-```
+````
 
 Scheduling the emails
 ---------------------
 
-I created several script with the logic & conditions (e.g. send last minute booking warning email to last minute bookers) to each report as well as their frequency.
+I created several scripts with the logic & conditions (e.g. send last minute booking warning email to last minute bookers) to each report as well as their frequency.
 
-For instance, in a script titled `daily.R` contains all transportation bookings we have for the day and the next few days. The essence of it is this:
+For instance, a script titled `daily.R` contains all transportation bookings we have for the day and the next few days. The essence of it is this:
 
 ```
 # generate report
@@ -231,7 +232,7 @@ The same logic of:
 2.  Generate HTML report
 3.  Send via email
 
-Is also applied to communication with clients, even in an iterative way using simple `IF THEN` statements.
+is also applied to communication with clients, even in an iterative way using simple `IF THEN` statements.
 
 For example, after our colleagues mark a transport as completed, we send clients an email asking for feedback on a Google Form. If the feedback is good, then we automatically ask them a day later to share it on public sites like TripAdvisor. All of this is automated (we always read our client feedback personally though).
 
@@ -240,4 +241,4 @@ Other than reporting and communication, one can also automate other mundane task
 Summary
 -------
 
-Being able to use APIs and schedule scripts on the cloud is incredibly powerful, and I'm really glad I've gotten to the point of being comfortable enough with R to do it. However, I have noticed that it would be useful to get more comfortable with a more general scripting language, such as Python, because R doesn't always have packages for common API's, whereas more common scripting languages do.
+Being able to use APIs and schedule scripts on the cloud is incredibly powerful, and I'm really glad I've gotten to the point of being comfortable enough with R to do it. However, I have noticed that it would be useful to get more comfortable with a more general scripting language, such as Python, because R doesn't always have packages for common APIs, whereas more common scripting languages do.

@@ -1,11 +1,12 @@
 ---
 title: Mixpanel Live - Growth and Analytics
-description: An appearance on Mixpanel's live stream and podcast on using Mixpanel as a growth and analytics tools.
+description: An appearance on Mixpanel's live stream and podcast on using Mixpanel as a growth and analytics tool.
 toc: true
 tags:
 - Finance
 - Growth
 categories:
+- Media
 date: '2023-01-27T13:11:22+08:00'
 featuredImage: images/mixpanel_interview.png
 draft: false

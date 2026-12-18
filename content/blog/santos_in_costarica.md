@@ -7,7 +7,7 @@ Categories = ["R","Shiny","Costa Rica","Latin America"]
 series = "hacking"
 +++
 
-One of the first things a traveller notices when going to Costa Rica is that almost every town or city is named after a Saint. Growing up in Costa Rica, I just assumed this was something true of all Latin American countries, a legacy of Spanish colonial times. California has San Jose, San Fransisco, etc. I thought it was like that from California to Argentina.
+One of the first things a traveller notices when going to Costa Rica is that almost every town or city is named after a saint. Growing up in Costa Rica, I just assumed this was something true of all Latin American countries, a legacy of Spanish colonial times. California has San Jose, San Francisco, etc. I thought it was like that from California to Argentina.
 
 After some travelling in Latin America I realised this was simply not true. Cuba is exceptionally adept at original names (e.g. Guantanamo). Even neighbouring Nicaragua seemed to have more varied names. It turns out Costa Ricans are particularly unoriginal with names, after all approximately 10% of the population's last name is [Rodriguez, Vargas, Jimenez, Mora or Rojas](http://forebears.io/costa-rica#surnames). Similarly, 16% of all locations were named after a saint.
 

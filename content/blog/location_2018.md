@@ -13,7 +13,7 @@ featuredImage:
 draft: false
 ---
 
-I spent a lot of time this year on the road. I started 2018 on a tropical beach in the Phillipines and ended it in Lisbon, with a lot of trips in between. Given that I spent a good part of this year playing around with maps for my thesis, I thought it would be fun to use my Google Location Services data to animate my movement this year. Here is the result:
+I spent a lot of time last year on the road. I started 2018 on a tropical beach in the Philippines and ended it in Lisbon, with a lot of trips in between. Given that I spent a good part of this year playing around with maps for my thesis, I thought it would be fun to use my Google Location Services data to animate my movement this year. Here is the result:
 
 ![image](/images/2me2018.gif)
 
@@ -21,7 +21,7 @@ I spent a lot of time this year on the road. I started 2018 on a tropical beach 
 How did I make this animation?
 ------------------------------
 
-First, I download my Location History using [Google Takeout](https://takeout.google.com/settings/takeout). Then, I extracted the relevant data from the resulting JSON file using this code in R:
+First, I downloaded my Location History using [Google Takeout](https://takeout.google.com/settings/takeout). Then, I extracted the relevant data from the resulting JSON file using this code in R:
 
 ```
 path <- "H.json"
@@ -57,7 +57,7 @@ locByDay <- loc  %>%
   filter_time(~'2018' ) %>%  #filter to 2018
   thicken(interval = "day",colname = "Day") %>%  # get each day out of the timestamp
   group_by(Day) %>%
-  summarise(lat = mean(lat), # take the mean lattitude and longitude measurements for each day
+  summarise(lat = mean(lat), # take the mean latitude and longitude measurements for each day
             lon = mean(lon)) %>%
   pad(interval = "day") %>%  # get the missing days
   mutate( # this is the missing data I am filling in manually.

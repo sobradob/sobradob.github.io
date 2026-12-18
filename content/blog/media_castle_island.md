@@ -7,6 +7,7 @@ tags:
 - Crypto
 - Cuba
 categories:
+- Media
 date: '2021-06-04T13:11:22+08:00'
 featuredImage:
 draft: false

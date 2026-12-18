@@ -22,8 +22,8 @@ In [Hammurabi's ancient Babylon](https://en.wikipedia.org/wiki/Code_of_Hammurabi
 
 Both Donald Trump and Bernie Sanders have recently proposed [capping credit card interest](https://www.businessinsider.com/bernie-sanders-elon-musk-very-smart-rfk-jr-is-right-2024-12 "https://www.businessinsider.com/bernie-sanders-elon-musk-very-smart-rfk-jr-is-right-2024-12") rates at 10%: a rare moment of agreement between political opposites. While the intention to protect consumers is admirable, such proposals risk misdiagnosing the real problem.
 
-**Understanding The True Cost of Credit Cards**
------------------------------------------------
+Understanding the True Cost of Credit Cards
+-------------------------------------------
 
 Traditional consumer credit relies heavily on a [problematic model](https://www.forbes.com/sites/billhardekopf/2024/12/20/this-week-in-credit-card-news-so-many-retail-credit-cards-rip-off-consumers/ "https://www.forbes.com/sites/billhardekopf/2024/12/20/this-week-in-credit-card-news-so-many-retail-credit-cards-rip-off-consumers/") that takes advantage of the unintuitive nature of compounding credit. Credit card companies, for instance, generate significant profits from a small group of customers known as "revolvers": those who carry balances month to month, accumulating compound interest while occasionally incurring late fees. What starts as a small balance can multiply several times through this combination of penalties and compound interest.
 
@@ -32,7 +32,7 @@ This creates a stark transfer of wealth in the American financial system. Those 
 Why APR Calculations Can Be Misleading
 --------------------------------------
 
-Annual Percentage Rate (APR) calculations become particularly distorted for small, short-term loans. The formula assumes that interest compounds over a full year, but most small loans are repaid within weeks or months. For instance, UK data shows the [average payday loan duration](https://boazsobrado.com/blog/2023/09/23/the-numbers-behind-small-loans// "https://boazsobrado.com/blog/2023/09/23/the-numbers-behind-small-loans/\") is just 22 days. When stretched to an annual basis, even modest fees can appear astronomical - a $30 fee on a $200 loan for one month mathematically translates to several hundred percent APR, even though the customer only ever pays $30.
+Annual Percentage Rate (APR) calculations become particularly distorted for small, short-term loans. The formula assumes that interest compounds over a full year, but most small loans are repaid within weeks or months. For instance, UK data shows the [average payday loan duration](https://boazsobrado.com/blog/2023/09/23/the-numbers-behind-small-loans/) is just 22 days. When stretched to an annual basis, even modest fees can appear astronomical - a $30 fee on a $200 loan for one month mathematically translates to several hundred percent APR, even though the customer only ever pays $30.
 
 This mathematical quirk explains why even responsible lenders focused on small consumer loans show seemingly high APRs. The issue becomes more acute when considering fixed costs. Both a $100 loan and a $10,000 loan might require the same $10 in administrative costs, but when expressed as an APR, that $10 appears as a much higher percentage rate on the smaller loan.
 

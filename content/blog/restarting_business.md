@@ -1,6 +1,6 @@
 ---
 title: Restarting your sales after a coronavirus lockdown
-description: Using a MCMC BTYD model to estimate which of your clients would have purchased had the lockdown not happened.
+description: Using an MCMC BTYD model to estimate which of your clients would have purchased had the lockdown not happened.
 toc: true
 tags:
 categories:
@@ -12,7 +12,7 @@ series:
 ---
 
 
-As I write this, a novel strain of coronavirus (colloquially known as *the rona*) has a global lockdown. Unemployment rates are skyrocketing, the stock market has dropped substantially, but not nearly as much as consumer sentiment. Millions of businesses around the world, from small businesses like nail salons to tech giants like Airbnb are now facing the same problem: no revenues. At this point, we can only guess how long lockdowns will last. But there are encouraging signs that governments have decided to open. [Austria plans to be open in May](https://www.euractiv.com/section/coronavirus/news/austrias-government-presents-covid-19-exit-schedule/). For cash strapped businesses, it is essential to get back into action as soon as possible.
+As I write this, a novel strain of coronavirus (colloquially known as *the rona*) has caused a global lockdown. Unemployment rates are skyrocketing, the stock market has dropped substantially, but not nearly as much as consumer sentiment. Millions of businesses around the world, from small businesses like nail salons to tech giants like Airbnb are now facing the same problem: no revenues. At this point, we can only guess how long lockdowns will last. But there are encouraging signs that governments have decided to open. [Austria plans to be open in May](https://www.euractiv.com/section/coronavirus/news/austrias-government-presents-covid-19-exit-schedule/). For cash strapped businesses, it is essential to get back into action as soon as possible.
 
 **In this post, I will show how you can predict who would have purchased from your business, had the lockdowns not happened.**
 
@@ -55,23 +55,23 @@ This information is sufficient to fit most BTYD models to estimate orders. Some 
 
 ### Markov Chain Monte Carlo Methods
 
-In this case, our primary concern is not to estimate the customer lifetime value, or to figure our which one of our customers is "dead", but rather to figure out which customer would have purchased from us had the lockdown not happened.
+In this case, our primary concern is not to estimate the customer lifetime value, or to figure out which one of our customers is "dead", but rather to figure out which customer would have purchased from us had the lockdown not happened.
 
 This is where Markov Chain Monte Carlo methods come in. According to [Wikipedia](https://en.wikipedia.org/wiki/Markov_chain_Monte_Carlo):
 
 > In statistics, Markov chain Monte Carlo (MCMC) methods comprise a class of algorithms for sampling from a probability distribution.
 
-MCMC methods make it (relatively) simple to estimate probabilities using that would be otherwise hard (or impossible) to compute.
+MCMC methods make it (relatively) simple to estimate probabilities that would otherwise be hard (or impossible) to compute.
 
-In our case the probability distribution we are interested in is not P(Alive), nor the distribubtion of orders a customer will make over a given timeframe (the length of the lockdown), but rather the probability that a customer will make at least one purchase over the length of the lockdown.
+In our case the probability distribution we are interested in is not P(Alive), nor the distribution of orders a customer will make over a given timeframe (the length of the lockdown), but rather the probability that a customer will make at least one purchase over the length of the lockdown.
 
 ### Example: implementing the model
 
-To implement the model we use the [BTYD plus](https://cran.r-project.org/web/packages/BTYDplus/vignettes/BTYDplus-HowTo.pdf) package in R which contains multiple BTYD models. In our case we will use the Abe (2009) model, which allows for predictors to be included.
+To implement the model we use the [BTYDplus](https://cran.r-project.org/web/packages/BTYDplus/vignettes/BTYDplus-HowTo.pdf) package in R which contains multiple BTYD models. In our case we will use the Abe (2009) model, which allows for predictors to be included.
 
 For this example we'll use a data set which consists of purchases made by customers of CDNOW in the late 1990s. CDNOW was a billion dollar tech company during the dotcom bubble, which was eventually absorbed by Amazon.
 
-After importing the data and some pre-processing (detailed in the link above), we make the assumption that the pandemic induced lockdowns lasts for two months (from April 1998 to June 1998).
+After importing the data and some pre-processing (detailed in the link above), we make the assumption that the pandemic-induced lockdowns last for two months (from April 1998 to June 1998).
 
 ```
 cdnowCbs <- elog2cbs(cdnowElog,
@@ -99,7 +99,7 @@ In addition, we also included the (scaled) value of the first purchase as a cova
 draws.m2 <- abe.mcmc.DrawParameters(cdnowCbs, covariates = c("first.sales"),
                                     mcmc = 7500, burnin = 2500)
 
-# using the drawn parameters estimates how many orders the each customer will make
+# using the drawn parameters estimates how many orders each customer will make
 draws_xstar <- mcmc.DrawFutureTransactions(cdnowCbs,draws.m2)
 
 # calculates P(Active) for each customer using the distribution of orders
@@ -109,11 +109,11 @@ cdnowCbs$pActive <- mcmc.PActive(draws_xstar)
 
 First, we have to check that the MCMC model has converged. Basically, we want to make sure that the parameters estimated by the MCMC model aren't complete nonsense.
 
-There are [multiple ways of doing this](http://sbfnk.github.io/mfiidd/mcmc_diagnostics.html), which we will not go into, but on a superficial level it looks that the model has convergence is okayish. Not great, but not completely useless either.
+There are [multiple ways of doing this](http://sbfnk.github.io/mfiidd/mcmc_diagnostics.html), which we will not go into, but on a superficial level it looks like the model's convergence is okayish. Not great, but not completely useless either.
 
-![traceplots.png](http://boazsobrado.com/images/traceplots.png)
+![traceplots.png](/images/traceplots.png)
 
-Lets see the results:
+Let's see the results:
 
 | Group P(Active) | Observed P(Active) | Predicted P(Active) | Customers |
 | :-- | --: | --: | --: |

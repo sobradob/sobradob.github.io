@@ -75,7 +75,7 @@ Imagina que contrataste a un director creativo senior a $500/hora. No le enviar�
 
 Le enviarías un brief: aquí está el producto, aquí está a quién le estamos vendiendo, aquí está el ángulo emocional, aquí está cómo se ve algo bueno, aquí está lo que hay que evitar, aquí está el formato y la extensión.
 
-Así es exactamente como debes hablarle a los modelos de IA, y la brecha entre un prompt de una línea y un brief adecuado es la brecha entre contenido que borras y contenido que publicas.
+Así es exactamente como debes hablarles a los modelos de IA, y la brecha entre un prompt de una línea y un brief adecuado es la brecha entre contenido que borras y contenido que publicas.
 
 ### El framework del brief:
 
@@ -103,7 +103,7 @@ Lo específico le gana a lo ingenioso, siempre.
 
 "Escribe un anuncio de Facebook para un suero de skincare" produce basura.
 
-"Escribe un anuncio de Facebook de 3 líneas para un suero de vitamina C dirigido a mujeres de 25-35 que han probado productos de farmacia y están listas para invertir en algo que realmente funcione - el tono debe ser seguro pero no clínico, como una amiga que está genuinamente emocionada por un producto, el gancho debe mencionar una frustración específica, el CTA dirige a un quiz no a una página de producto" produce algo usable.
+"Escribe un anuncio de Facebook de 3 líneas para un suero de vitamina C dirigido a mujeres de 25-35 que han probado productos de farmacia y están listas para invertir en algo que realmente funcione - el tono debe ser seguro pero no clínico, como una amiga que está genuinamente emocionada por un producto, el gancho debe mencionar una frustración específica, el CTA dirige a un quiz, no a una página de producto" produce algo usable.
 
 ## System prompts: construyendo un empleado IA personalizado para tu marca
 
@@ -129,7 +129,7 @@ Los guiones UGC tienen que sonar naturales de una manera que el copy publicitari
 
 ### Los formatos a dominar:
 
-**Testimonio:** La estructura "era escéptico pero..." Vacilación que suena genuina, detalles específicos que se sienten vividos, un resultado que suena como algo que una persona real realmente diría.
+**Testimonio:** La estructura "era escéptico pero..." Vacilación que suena genuina, detalles específicos que se sienten vívidos, un resultado que suena como algo que una persona real realmente diría.
 
 **Problema-solución:** Empieza con una frustración específica y relatable. El momento del descubrimiento. Luego el resultado. La secuencia importa más que cualquier línea individual.
 
@@ -149,7 +149,7 @@ Los personajes IA consistentes te permiten ejecutar campañas de video completas
 
 Nano Banana maneja bien el trabajo de personajes basado en imágenes: renderizado de texto perfecto, generación de personajes consistente, descripciones en lenguaje natural que no requieren sopa de palabras clave. Para video, el sistema de cameo de Sora 2 bloquea la identidad del personaje a través de escenas a un nivel que nada más iguala actualmente.
 
-El pipeline: diseña el personaje (u obtiene imagen de referencia de la web, ej. Pinterest), genera imágenes de referencia en diferentes expresiones y ángulos, bloquea parámetros de identidad para consistencia, luego construye variaciones de escena.
+El pipeline: diseña el personaje (u obtén una imagen de referencia de la web, ej. Pinterest), genera imágenes de referencia en diferentes expresiones y ángulos, bloquea parámetros de identidad para consistencia, luego construye variaciones de escena.
 
 Construye 2-3 perfiles de personaje completos con hojas de referencia antes de necesitarlos.
 
@@ -197,7 +197,7 @@ ElevenLabs y MiniMax generan voces en off que son genuinamente difíciles de dis
 
 La coincidencia de tono importa tanto como la selección de voz. La misma voz leyendo un testimonio emocionado versus un explicador calmado versus un CTA urgente requiere diferentes configuraciones de entrega; ajústalas deliberadamente en lugar de usar una configuración para todo.
 
-Para contenido multilingüe, generar el mismo guión en múltiples idiomas con pronunciación natural es una de las capacidades más subutilizadas en toda la pila tecnológica.
+Para contenido multilingüe, generar el mismo guion en múltiples idiomas con pronunciación natural es una de las capacidades más subutilizadas en toda la pila tecnológica.
 
 Una nota de formato que la mayoría ignora: la puntuación y los saltos de línea en tus guiones controlan el ritmo y el énfasis en la salida de la IA.
 
@@ -217,8 +217,8 @@ Genera 3-5 variaciones, elige la que tenga movimiento de mano natural y el produ
 
 Todo lo anterior se une en un flujo de trabajo repetible:
 
-1. Escribe el guión UGC usando Claude
-2. Genera tu personaje IA en la escena y outfit correcto con Nano Banana
+1. Escribe el guion UGC usando Claude
+2. Genera tu personaje IA en la escena y outfit correctos con Nano Banana
 3. Genera el clip de video con tus frameworks de prompting
 4. Si tu video no tiene voz nativa, genera voz en off con ElevenLabs y procésala a través de Adobe Podcast
 5. Escala el video a través de Topaz Enhancer

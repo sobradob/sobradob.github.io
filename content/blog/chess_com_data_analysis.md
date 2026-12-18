@@ -25,29 +25,28 @@ After several years of playing chess on Chess.com, I decided to download my comp
 
 The most striking pattern in my chess activity shows distinct peaks and valleys. My chess obsession reached its zenith in mid-2020, when I was playing over 300 games per month, which is roughly 10 games per day!
 
-This was followed by a dramatic decline when covid lockdowns were over, with activity dropping to almost zero for several months.
+This was followed by a dramatic decline when COVID lockdowns were over, with activity dropping to almost zero for several months.
 
 A second significant spike occurred in early 2023, reaching around 200 games per month, followed by another period of reduced activity. This pattern suggests that my chess playing follows a boom-and-bust cycle, likely correlating with periods of high motivation followed by burnout or competing priorities.
 
 ## The Rating Journey: Progress Over Time
 
-![ELO vs Time](/images/elo_vs_time_scatter.png)
+![Elo vs Time](/images/elo_vs_time_scatter.png)
 
 The time series of my rating reveals several interesting phases:
 
-- **2020 - The Learning Phase**: Starting around 800, with high volatility as the ELO algorithm is learning my skill levels.
+- **2020 - The Learning Phase**: Starting around 800, with high volatility as the Elo algorithm is learning my skill levels.
 - **2022 - Steady Improvement**: A clear upward trend, reaching my peak around 1,500+ in early 2023.
-
 - **2023 - The Peak**: My strongest period, consistently playing in the 1,400-1,500 range with occasional spikes above 1,550. I think I took some lessons around this time and took it fairly seriously.
 - **2024-2025 - Stabilization**: More consistent performance in the 1,400-1,500 range, with less dramatic swings (albeit I did fall for a summer).
 
 ## Rating vs. Volume: Does Practice Make Perfect?
 
-![ELO vs Games Played](/images/elo_vs_games_scatter.png)
+![Elo vs Games Played](/images/elo_vs_games_scatter.png)
 
 The relationship between games played and rating shows a weak positive correlation (0.151). While there's a slight upward trend suggesting that months with more games tend to have higher average ratings, the correlation is surprisingly weak. This challenges the simple "practice makes perfect" narrative.
 
-![ELO vs Games Played](/images/elo_vs_games_boxplot.png)
+![Elo by Games Played (boxplot)](/images/elo_vs_games_boxplot.png)
 
 
 Several observations emerge:

@@ -20,7 +20,7 @@ draft: false
 
 Last October I posted a [thread on X](https://x.com/sobradob/status/2043941570794402234) about Hungary's immigration surge. The data has since been updated with January 2026 numbers from the Hungarian Statistical Office (KSH). The picture has only become more striking.
 
-Despite Viktor Orbán's anti-immigration rhetoric, Hungary now has 252,000 foreign nationals. Nearly double the pre-COVID level.
+Despite Viktor Orbán's anti-immigration rhetoric, Hungary now has 252,000 foreign nationals, nearly double the pre-COVID level.
 
 ![Foreign nationals in Hungary, 1995–2026](/images/hungary_total.png)
 
