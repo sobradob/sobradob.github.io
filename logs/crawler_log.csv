@@ -38764,3 +38764,6 @@ timestamp,bot_name,request_count,host,path
 2026-12-22T20:00:00Z - 2026-12-22T21:00:00Z,Bytespider,1,boazsobrado.com,/images/spilling-salt-last-supper.jpeg
 2026-12-22T20:00:00Z - 2026-12-22T21:00:00Z,Bytespider,1,boazsobrado.com,/js/site.min.d31a7241569fdd674688c2c5c2b316ad22c4f806646a054262808bdb9c1f04e1.js
 2026-12-22T20:00:00Z - 2026-12-22T21:00:00Z,Bytespider,1,boazsobrado.com,/tags/trading/
+2026-12-23T01:00:00Z - 2026-12-23T02:00:00Z,Bingbot,1,boazsobrado.com,/blog/2023/08/20/the-blind-men-and-the-coin-part-ii/
+2026-12-23T01:00:00Z - 2026-12-23T02:00:00Z,Bytespider,1,boazsobrado.com,/blog/2024/09/10/ads-in-your-banking-app-why-fintechs-are-starting-ads-ventures/
+2026-12-23T01:00:00Z - 2026-12-23T02:00:00Z,Bytespider,1,boazsobrado.com,/robots.txt
