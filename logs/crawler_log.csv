@@ -38812,3 +38812,6 @@ timestamp,bot_name,request_count,host,path
 2026-12-24T10:00:00Z - 2026-12-24T11:00:00Z,ClaudeBot,1,boazsobrado.com,/robots.txt
 2026-12-24T10:00:00Z - 2026-12-24T11:00:00Z,ClaudeBot,1,boazsobrado.com,/sitemap.xml
 2026-12-24T10:00:00Z - 2026-12-24T11:00:00Z,GPTBot,1,boazsobrado.com,/sitemap.xml
+2026-12-24T17:00:00Z - 2026-12-24T18:00:00Z,Amazonbot,1,boazsobrado.com,/categories/facebook/
+2026-12-24T17:00:00Z - 2026-12-24T18:00:00Z,Bingbot,1,boazsobrado.com,/images/card-base_hud97a3ee8dc0be4d1d4ea2b6155275c97_3212_filter_17472961674907296849.png
+2026-12-24T17:00:00Z - 2026-12-24T18:00:00Z,Bytespider,1,boazsobrado.com,/boaz_sobrado_cv.pdf
