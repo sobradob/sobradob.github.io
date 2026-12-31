@@ -38924,3 +38924,6 @@ timestamp,bot_name,request_count,host,path
 2026-12-30T20:00:00Z - 2026-12-30T21:00:00Z,Bytespider,1,boazsobrado.com,/blog/
 2026-12-30T20:00:00Z - 2026-12-30T21:00:00Z,Bytespider,1,boazsobrado.com,/css/tufte.min.7dd68961528728af463e22679561ab79cc37f6b7fe5d5fec0109002d31a5c66f.css
 2026-12-30T20:00:00Z - 2026-12-30T21:00:00Z,Meta AI,1,boazsobrado.com,/sitemap-index.xml
+2026-12-31T01:00:00Z - 2026-12-31T02:00:00Z,Amazonbot,1,boazsobrado.com,/blog/2023/08/20/the-blind-men-and-the-coin-part-i/
+2026-12-31T01:00:00Z - 2026-12-31T02:00:00Z,ChatGPT,1,boazsobrado.com,/blog/2017/05/22/bayesian-images/
+2026-12-31T01:00:00Z - 2026-12-31T02:00:00Z,Meta AI,1,boazsobrado.com,/news-sitemap.xml
